@@ -1,0 +1,47 @@
+{
+ "rows": [
+  {
+   "product": "Fury(FQ-44A)",
+   "low": 2000,
+   "high": 3000,
+   "basis": "회사 전망 2,000만 달러 미만, 공군 목표 약 3,000만 달러",
+   "legacy": "F-35A",
+   "legacy_low": 8250,
+   "legacy_high": 8250,
+   "source": "The Aviationist",
+   "url": "https://theaviationist.com/2026/09/16/andurils-yfq-44a-fury-air-to-ground-munitions/"
+  },
+  {
+   "product": "Barracuda-500",
+   "low": 15,
+   "high": 21.8,
+   "basis": "목표 15만 달러, 보도 20만~21.8만 달러",
+   "legacy": "JASSM-ER",
+   "legacy_low": 110,
+   "legacy_high": 260,
+   "source": "Quwa",
+   "url": "https://quwa.org/north-america/profile-anduril-barracuda-autonomous-air-vehicle-family/"
+  },
+  {
+   "product": "Roadrunner",
+   "low": 50,
+   "high": 50,
+   "basis": "2.5억 달러 발주를 500발로 나눈 상한(실제 발당 가격은 더 낮음)",
+   "legacy": "패트리엇 요격탄",
+   "legacy_low": 400,
+   "legacy_high": 450,
+   "source": "Defense News",
+   "url": "https://www.defensenews.com/unmanned/2024/10/08/anduril-lands-250-million-pentagon-contract-for-drone-defense-system/"
+  }
+ ],
+ "meta": [
+  {
+   "label": "기준일",
+   "value": "2026-12-25"
+  },
+  {
+   "label": "만든 방법",
+   "value": "공개 보도와 공시를 조사해 정리한 보고서(Anduril 기업 심층 분석)에서 옮긴 값. 행마다 출처 이름(source)과 주소(url)가 있다."
+  }
+ ]
+}

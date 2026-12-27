@@ -1,0 +1,70 @@
+{
+ "rows": [
+  {
+   "company": "RTX",
+   "value": 2825.5,
+   "kind": "상장 시가총액",
+   "who": "비교",
+   "source": "CompaniesMarketCap",
+   "url": "https://companiesmarketcap.com/defense-contractors/largest-companies-by-market-cap/"
+  },
+  {
+   "company": "Lockheed Martin",
+   "value": 1433.5,
+   "kind": "상장 시가총액",
+   "who": "비교",
+   "source": "CompaniesMarketCap",
+   "url": "https://companiesmarketcap.com/defense-contractors/largest-companies-by-market-cap/"
+  },
+  {
+   "company": "General Dynamics",
+   "value": 1024.6,
+   "kind": "상장 시가총액",
+   "who": "비교",
+   "source": "CompaniesMarketCap",
+   "url": "https://companiesmarketcap.com/defense-contractors/largest-companies-by-market-cap/"
+  },
+  {
+   "company": "Anduril(직원 주식 매각 기준)",
+   "value": 900,
+   "kind": "비상장 평가",
+   "who": "Anduril",
+   "source": "OCBJ",
+   "url": "https://www.ocbj.com/newsletter-feed/anduril-employee-tender-offer-would-value-co-at-90b-cnbc/"
+  },
+  {
+   "company": "Northrop Grumman",
+   "value": 821.9,
+   "kind": "상장 시가총액",
+   "who": "비교",
+   "source": "CompaniesMarketCap",
+   "url": "https://companiesmarketcap.com/defense-contractors/largest-companies-by-market-cap/"
+  },
+  {
+   "company": "Anduril(Series H)",
+   "value": 610,
+   "kind": "비상장 평가",
+   "who": "Anduril",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/05/13/anduril-raises-5b-doubles-valuation-to-61b/"
+  },
+  {
+   "company": "L3Harris",
+   "value": 510.9,
+   "kind": "상장 시가총액",
+   "who": "비교",
+   "source": "CompaniesMarketCap",
+   "url": "https://companiesmarketcap.com/defense-contractors/largest-companies-by-market-cap/"
+  }
+ ],
+ "meta": [
+  {
+   "label": "기준일",
+   "value": "2026-12-25"
+  },
+  {
+   "label": "만든 방법",
+   "value": "공개 보도와 공시를 조사해 정리한 보고서(Anduril 기업 심층 분석)에서 옮긴 값. 행마다 출처 이름(source)과 주소(url)가 있다."
+  }
+ ]
+}

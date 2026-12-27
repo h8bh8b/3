@@ -1,0 +1,23 @@
+{
+ "rows": [
+  {
+   "key": "recon",
+   "item": "예산조정법 국방 의무지출",
+   "requested": 3500,
+   "in_resolution": 600,
+   "asof": "2026년 8월",
+   "source": "CSIS",
+   "url": "https://www.csis.org/analysis/tracking-fy-2027-defense-appropriations-reconciliation-and-supplemental-request"
+  }
+ ],
+ "meta": [
+  {
+   "label": "기준일",
+   "value": "2026-12-25"
+  },
+  {
+   "label": "만든 방법",
+   "value": "공개 보도와 공시를 조사해 정리한 보고서(Anduril 기업 심층 분석)에서 옮긴 값. 행마다 출처 이름(source)과 주소(url)가 있다."
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "rows": [
+  {
+   "product": "Fury",
+   "target": "초기 연 약 50대, 3교대 최대 150대",
+   "actual": "2026년 7월 오하이오산 1호기, 본격 양산은 예산 통과 뒤",
+   "source": "Air & Space Forces Magazine",
+   "url": "https://www.airandspaceforces.com/look-anduril-new-factory-cca-production"
+  },
+  {
+   "product": "Barracuda-500",
+   "target": "2026년 말 연 수천 발, 2027년 7,000발",
+   "actual": "2026년 캘리포니아에서 생산 시작, 생산량 미공개",
+   "source": "Militarnyi",
+   "url": "https://militarnyi.com/en/news/anduril-manufacture-7000-barracuda-in-2027/"
+  },
+  {
+   "product": "Bolt-M",
+   "target": "2026년 월 약 175대",
+   "actual": "월 120대 유지, 최대 240대까지 가능",
+   "source": "TWZ",
+   "url": "https://www.twz.com/uncategorized/inside-andurils-bolt-m-kamikaze-drone-program"
+  },
+  {
+   "product": "Pulsar",
+   "target": "제시 없음",
+   "actual": "연 500대에서 1,000대로 라인 확장",
+   "source": "Soldier Systems",
+   "url": "https://soldiersystems.net/2026/06/29/surge-capacity-how-anduril-delivered-a-month-of-production-in-a-week/"
+  },
+  {
+   "product": "고체 로켓모터",
+   "target": "2026년 말 연 약 6,000기",
+   "actual": "2026년 7월 기준 양산 미개시(소식통), 회사는 일정대로라고 반박",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/anduril-rocket-motor-explosion-mississippi"
+  },
+  {
+   "product": "Dive-LD",
+   "target": "2024년 계획: 2026년 말 연 50척",
+   "actual": "최대 능력 도달 시점이 2027년 말로 늦춰짐",
+   "source": "Defense Daily",
+   "url": "https://www.defensedaily.com/anduril-ramping-up-undersea-drone-production-line-through-2027-aims-to-ready-extra-large-production-line-by-end-of-year/navy-usmc/"
+  },
+  {
+   "product": "Sentry 감시탑",
+   "target": "제시 없음",
+   "actual": "400기 이상 운용",
+   "source": "Anduril",
+   "url": "https://www.anduril.com/llms.txt"
+  }
+ ],
+ "meta": [
+  {
+   "label": "기준일",
+   "value": "2026-12-25"
+  },
+  {
+   "label": "만든 방법",
+   "value": "공개 보도와 공시를 조사해 정리한 보고서(Anduril 기업 심층 분석)에서 옮긴 값. 행마다 출처 이름(source)과 주소(url)가 있다."
+  }
+ ]
+}

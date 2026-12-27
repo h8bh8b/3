@@ -1,0 +1,30 @@
+{
+ "rows": [
+  {
+   "key": "total",
+   "item": "FY2027 국방 요청 전체",
+   "base": 11500,
+   "reconciliation": 3500,
+   "source": "Akin Gump",
+   "url": "https://www.akingump.com/en/insights/blogs/the-approps-drop/defense-funding-update-fy-2026-vs-fy-2027-toplines"
+  },
+  {
+   "key": "dawg",
+   "item": "자율전 전담 조직(DAWG) 요청",
+   "base": 10,
+   "reconciliation": 536,
+   "source": "Breaking Defense",
+   "url": "https://breakingdefense.com/2026/04/pentagon-officials-broadly-detail-55-billion-drone-plan-under-dawg/"
+  }
+ ],
+ "meta": [
+  {
+   "label": "기준일",
+   "value": "2026-12-25"
+  },
+  {
+   "label": "만든 방법",
+   "value": "공개 보도와 공시를 조사해 정리한 보고서(Anduril 기업 심층 분석)에서 옮긴 값. 행마다 출처 이름(source)과 주소(url)가 있다."
+  }
+ ]
+}

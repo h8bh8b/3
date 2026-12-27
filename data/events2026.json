@@ -1,0 +1,644 @@
+{
+ "rows": [
+  {
+   "date": "2026-01-08",
+   "month": 1,
+   "day": "1.8",
+   "kind": "정책과 예산",
+   "text": "방산업체 CEO 보수 상한 등을 담은 행정명령, Luckey는 대체로 지지",
+   "major": false,
+   "source": "Fortune",
+   "url": "https://fortune.com/2026/01/08/30-billion-defense-tech-company-founder-palmer-luckey-anduril-embraces-trumps-crack-down-threats-defense-industry/"
+  },
+  {
+   "date": "2026-01-19",
+   "month": 1,
+   "day": "1.19",
+   "kind": "수주와 사업",
+   "text": "해병대 Bolt-M 2,390만 달러 계약",
+   "major": false,
+   "source": "Soldier Systems",
+   "url": "https://soldiersystems.net/2026/01/19/anduril-awarded-23-9-million-contract-for-us-marine-corps-organic-precision-fires-light-program/"
+  },
+  {
+   "date": "2026-01-22",
+   "month": 1,
+   "day": "1.22",
+   "kind": "수주와 사업",
+   "text": "롱비치 캠퍼스(10억 달러) 발표",
+   "major": false,
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/01/22/palmer-luckey-says-the-coolest-thing-about-anduril-expanding-to-long-beach-is-the-fighter-jets/"
+  },
+  {
+   "date": "2026-02-14",
+   "month": 2,
+   "day": "2.14",
+   "kind": "자금과 몸값",
+   "text": "최대 80억 달러 조달 협상 보도",
+   "major": false,
+   "source": "NewsBytes(Bloomberg 인용)",
+   "url": "https://www.newsbytesapp.com/news/business/anduril-industries-in-talks-for-8b-funding-round/story"
+  },
+  {
+   "date": "2026-02-19",
+   "month": 2,
+   "day": "2.19",
+   "kind": "수주와 사업",
+   "text": "로켓모터 공장에 국방생산법 자금 4,370만 달러",
+   "major": false,
+   "source": "ASDNews",
+   "url": "https://www.asdnews.com/news/defense/2026/02/19/anduril-expands-rocket-motor-production-with-additional-437m-defense-production-act-title-iii-funding"
+  },
+  {
+   "date": "2026-02-28",
+   "month": 2,
+   "day": "2.28",
+   "kind": "정책과 예산",
+   "text": "미국의 대이란 공습 개시, Anduril 대드론 장비 실전 투입",
+   "major": false,
+   "source": "Business Insider(AOL 전재)",
+   "url": "https://www.aol.com/articles/andurils-president-says-firm-heavy-040829085.html"
+  },
+  {
+   "date": "2026-03-11",
+   "month": 3,
+   "day": "3.11",
+   "kind": "수주와 사업",
+   "text": "ExoAnalytic 인수 합의",
+   "major": false,
+   "source": "Reuters(The Star 전재)",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/03/11/anduril-to-acquire-space-surveillance-firm-exoanalytic-eyeing-more-golden-dome-capabilities"
+  },
+  {
+   "date": "2026-03-12",
+   "month": 3,
+   "day": "3.11",
+   "kind": "수주와 사업",
+   "text": "Dive-XL이 미 해군 시제 사업에 선정",
+   "major": false,
+   "source": "Defense News",
+   "url": "https://www.defensenews.com/unmanned/2026/03/12/us-navy-partners-with-anduril-to-develop-xl-underwater-vessel/"
+  },
+  {
+   "date": "2026-03-13",
+   "month": 3,
+   "day": "3.13",
+   "kind": "수주와 사업",
+   "text": "육군 전사 계약 체결(한도 200억 달러, 최장 10년)",
+   "major": true,
+   "source": "U.S. Army",
+   "url": "https://www.army.mil/article/291074/u_s_army_awards_enterprise_contract_for_it_commercial_solutions"
+  },
+  {
+   "date": "2026-03-16",
+   "month": 3,
+   "day": "3.16",
+   "kind": "수주와 사업",
+   "text": "전사 계약의 첫 발주 8,700만 달러",
+   "major": false,
+   "source": "Breaking Defense",
+   "url": "https://breakingdefense.com/2026/03/army-awards-anduril-counter-drone-task-order-as-first-in-new-20b-contract-vehicle/"
+  },
+  {
+   "date": "2026-03-23",
+   "month": 3,
+   "day": "3.23",
+   "kind": "제품과 시험",
+   "text": "Arsenal-1에서 Fury 생산 개시",
+   "major": true,
+   "source": "Breaking Defense",
+   "url": "https://breakingdefense.com/2026/03/as-fury-production-starts-anduril-pledging-a-different-production-approach-at-arsenal-1/"
+  },
+  {
+   "date": "2026-03-26",
+   "month": 3,
+   "day": "3.26",
+   "kind": "차질과 논란",
+   "text": "해군이 무인수상정(MASC) 사업 취소",
+   "major": true,
+   "source": "USNI News",
+   "url": "https://news.usni.org/2026/03/26/navy-creates-new-marketplace-for-medium-unmanned-surface-vessels-after-cancelling-masc-program"
+  },
+  {
+   "date": "2026-03-27",
+   "month": 3,
+   "day": "3월",
+   "kind": "차질과 논란",
+   "text": "WIRED의 로켓모터 공장 탐사보도(안전 사고와 지연)",
+   "major": false,
+   "source": "WIRED(미러)",
+   "url": "https://diff.rmendes.net/diff/421"
+  },
+  {
+   "date": "2026-04-20",
+   "month": 4,
+   "day": "4.20",
+   "kind": "수주와 사업",
+   "text": "HD현대와 첫 무인수상정 건조 착수",
+   "major": false,
+   "source": "Military Times",
+   "url": "https://www.militarytimes.com/industry/techwatch/2026/04/20/anduril-hd-hyundai-expands-partnership-with-first-autonomous-surface-vessel-in-production/"
+  },
+  {
+   "date": "2026-04-24",
+   "month": 4,
+   "day": "4.24",
+   "kind": "수주와 사업",
+   "text": "골든돔 우주 기반 요격체 시제 12개사에 포함",
+   "major": false,
+   "source": "Fortune",
+   "url": "https://fortune.com/2026/04/25/spacex-anduril-lockheed-raytheon-northrop-golden-dome-interceptor-contracts/"
+  },
+  {
+   "date": "2026-05-07",
+   "month": 5,
+   "day": "5.7",
+   "kind": "수주와 사업",
+   "text": "네덜란드 국방부 대드론 계약",
+   "major": false,
+   "source": "Unmanned Airspace",
+   "url": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/dutch-ministry-of-defence-awards-c-uas-contract-to-anduril/"
+  },
+  {
+   "date": "2026-05-07",
+   "month": 5,
+   "day": "5.7",
+   "kind": "수주와 사업",
+   "text": "현대로템과 지휘통제 MOU(서울)",
+   "major": false,
+   "source": "현대자동차그룹 뉴스룸",
+   "url": "https://www.hyundaimotorgroup.com/ko/news/hyundai-rotem-anduril-ai-command-control-system"
+  },
+  {
+   "date": "2026-05-13",
+   "month": 5,
+   "day": "5.13",
+   "kind": "자금과 몸값",
+   "text": "Series H: 50억 달러 조달, 기업가치 610억 달러",
+   "major": true,
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/05/13/anduril-raises-5b-doubles-valuation-to-61b/"
+  },
+  {
+   "date": "2026-05-13",
+   "month": 5,
+   "day": "5.13",
+   "kind": "수주와 사업",
+   "text": "육군 Barracuda-500M 기본합의(3년간 최소 3,000발)",
+   "major": false,
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/u-s-department-of-war-and-anduril-sign-agreement-for-mass-production-of-barracuda-500m-cruise-missiles/"
+  },
+  {
+   "date": "2026-06-05",
+   "month": 6,
+   "day": "6.5",
+   "kind": "수주와 사업",
+   "text": "쿠웨이트 대상 19.8억 달러 대드론 판매 승인(계약은 미확인)",
+   "major": false,
+   "source": "Breaking Defense",
+   "url": "https://breakingdefense.com/2026/06/us-approves-2b-sale-of-anduril-counter-drone-systems-to-kuwait/"
+  },
+  {
+   "date": "2026-06-17",
+   "month": 6,
+   "day": "6.17",
+   "kind": "수주와 사업",
+   "text": "공군 CCA 양산 계약(General Atomics와 함께)",
+   "major": true,
+   "source": "미 공군(AFLCMC)",
+   "url": "https://www.aflcmc.af.mil/NEWS/Article/4521029/air-force-advances-future-of-air-superiority-with-cca-contracts/"
+  },
+  {
+   "date": "2026-06-22",
+   "month": 6,
+   "day": "6.22",
+   "kind": "수주와 사업",
+   "text": "육군 NGC2 공통 데이터 기반 주관사 선정",
+   "major": false,
+   "source": "Breaking Defense",
+   "url": "https://breakingdefense.com/2026/06/army-picks-anduril-to-lead-next-gen-c2-common-data-layer-baseline/"
+  },
+  {
+   "date": "2026-06-25",
+   "month": 6,
+   "day": "6.25",
+   "kind": "수주와 사업",
+   "text": "Nissan 옷파마 공장 인수 협상 보도",
+   "major": false,
+   "source": "Reuters(TimesLIVE 전재)",
+   "url": "https://www.timeslive.co.za/news/sci-tech/2026-06-25-us-defence-firm-anduril-in-talks-for-nissan-plant-to-build-drones-in-japan-sources/"
+  },
+  {
+   "date": "2026-06-26",
+   "month": 6,
+   "day": "6.26경",
+   "kind": "차질과 논란",
+   "text": "미시시피 로켓모터 시험대 폭발",
+   "major": true,
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/anduril-rocket-motor-explosion-mississippi"
+  },
+  {
+   "date": "2026-07-06",
+   "month": 7,
+   "day": "7월",
+   "kind": "수주와 사업",
+   "text": "첫 NATO 계약(Lattice 평가 대상 선정)",
+   "major": false,
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/anduril-secures-first-nato-contract-as-ncia-selects-lattice-for-allied-air-command-and-control-data-platform-evaluation/"
+  },
+  {
+   "date": "2026-07-07",
+   "month": 7,
+   "day": "7.7",
+   "kind": "수주와 사업",
+   "text": "폴란드 PGZ와 Barracuda 현지 생산 협력",
+   "major": false,
+   "source": "Aviation Week",
+   "url": "https://aviationweek.com/defense/missile-defense-weapons/andurils-barracuda-500m-missile-be-made-poland-pgz"
+  },
+  {
+   "date": "2026-07-07",
+   "month": 7,
+   "day": "7.7",
+   "kind": "제품과 시험",
+   "text": "첫 자체 통합 위성 발사",
+   "major": false,
+   "source": "Aviation Week",
+   "url": "https://aviationweek.com/space/satellites/andurils-first-fully-integrated-satellite-now-orbit"
+  },
+  {
+   "date": "2026-07-15",
+   "month": 7,
+   "day": "7.15",
+   "kind": "수주와 사업",
+   "text": "공군 Barracuda-500 7년 기본합의(FAMM)",
+   "major": false,
+   "source": "Air & Space Forces Magazine",
+   "url": "https://www.airandspaceforces.com/pentagon-announces-multiyear-deals-to-buy-thousands-of-affordable-cruise-missiles/"
+  },
+  {
+   "date": "2026-07-15",
+   "month": 7,
+   "day": "7.15",
+   "kind": "제품과 시험",
+   "text": "Fury 첫 무장 발사 발표",
+   "major": false,
+   "source": "Air & Space Forces Magazine",
+   "url": "https://www.airandspaceforces.com/anduril-yfq-44-fires-live-missile-landmark-cca-test/"
+  },
+  {
+   "date": "2026-07-20",
+   "month": 7,
+   "day": "7.20",
+   "kind": "제품과 시험",
+   "text": "무인 틸트로터 Thunder 공개",
+   "major": false,
+   "source": "Breaking Defense",
+   "url": "https://breakingdefense.com/2026/07/anduril-reveals-thunder-a-loyal-wingman-drone-for-helicopters/"
+  },
+  {
+   "date": "2026-07-23",
+   "month": 7,
+   "day": "7.23",
+   "kind": "차질과 논란",
+   "text": "Rheinmetall 제휴 축소 보도",
+   "major": false,
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-07-23/anduril-s-year-old-rheinmetall-drone-partnership-is-scaled-back"
+  },
+  {
+   "date": "2026-07-24",
+   "month": 7,
+   "day": "7.24",
+   "kind": "자금과 몸값",
+   "text": "약 1,000억 달러 평가의 조달 협상 보도",
+   "major": false,
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/07/24/anduril-reportedly-in-talks-to-raise-funding-at-100b-valuation-more-than-3x-last-years-mark/"
+  },
+  {
+   "date": "2026-07-27",
+   "month": 7,
+   "day": "7.27",
+   "kind": "제품과 시험",
+   "text": "오하이오산 Fury 1호기 출고",
+   "major": false,
+   "source": "Military Times",
+   "url": "https://www.militarytimes.com/industry/techwatch/2026/07/28/first-anduril-yfq-44a-rolls-off-production-line-for-us-cca-program/"
+  },
+  {
+   "date": "2026-08-12",
+   "month": 8,
+   "day": "8.12",
+   "kind": "차질과 논란",
+   "text": "국토안보부 대드론 계약 수단 제품 분야 탈락, 이의제기",
+   "major": false,
+   "source": "GAO",
+   "url": "https://www.gao.gov/docket/b-424504.2"
+  },
+  {
+   "date": "2026-08-17",
+   "month": 8,
+   "day": "8.17",
+   "kind": "수주와 사업",
+   "text": "육군 헤드셋(SBMC) 2단계 진입",
+   "major": false,
+   "source": "DefenseScoop",
+   "url": "https://defensescoop.com/2026/08/17/anduril-tech-soldier-borne-mission-command-program/"
+  },
+  {
+   "date": "2026-08-21",
+   "month": 8,
+   "day": "8.21",
+   "kind": "차질과 논란",
+   "text": "시애틀 조선소 철수 확인",
+   "major": false,
+   "source": "GeekWire",
+   "url": "https://www.geekwire.com/2026/anduril-exits-seattle-shipyard-following-canceled-navy-program-and-omission-from-new-warship-list/"
+  },
+  {
+   "date": "2026-08-28",
+   "month": 8,
+   "day": "8.28",
+   "kind": "수주와 사업",
+   "text": "대만의 Altius 2,032대 계약(약 8.47억 달러)",
+   "major": true,
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/08/28/taiwan-acquires-anduril-altius/"
+  },
+  {
+   "date": "2026-09-08",
+   "month": 9,
+   "day": "9.8",
+   "kind": "차질과 논란",
+   "text": "이란이 Dive-LD 무인잠수정 나포",
+   "major": false,
+   "source": "DefenseScoop",
+   "url": "https://defensescoop.com/2026/09/08/us-militarys-anduril-dive-ld-drone-captured-by-iran/"
+  },
+  {
+   "date": "2026-09-14",
+   "month": 9,
+   "day": "9.14",
+   "kind": "정책과 예산",
+   "text": "공군, 2032년까지 CCA 500대 방침",
+   "major": false,
+   "source": "DefenseScoop",
+   "url": "https://defensescoop.com/2026/09/14/air-force-plans-to-field-500-cca-drones-by-2032/"
+  },
+  {
+   "date": "2026-09-29",
+   "month": 9,
+   "day": "9.29",
+   "kind": "차질과 논란",
+   "text": "해군 무인수상정 30척 생산 합의에서 제외",
+   "major": false,
+   "source": "Military Times",
+   "url": "https://www.militarytimes.com/news/your-navy/2026/09/29/us-navy-taps-3-firms-to-build-musvs-for-around-40m-per-vessel/"
+  },
+  {
+   "date": "2026-09-30",
+   "month": 9,
+   "day": "9.30",
+   "kind": "정책과 예산",
+   "text": "국방부 미래전 연구 Project Meridian 출범, Luckey가 공동 책임자",
+   "major": true,
+   "source": "Axios",
+   "url": "https://axios.com/2026/09/30/pentagon-hegseth-musk-gingrich-anduril"
+  },
+  {
+   "date": "2026-09-30",
+   "month": 9,
+   "day": "9.30",
+   "kind": "수주와 사업",
+   "text": "공군 MQ-9 후속기 사업 7개사에 선정",
+   "major": false,
+   "source": "Air & Space Forces Magazine",
+   "url": "https://www.airandspaceforces.com/seven-companies-make-first-cut-mma-drone-program/"
+  },
+  {
+   "date": "2026-10-02",
+   "month": 10,
+   "day": "10.2",
+   "kind": "수주와 사업",
+   "text": "수중 통신 업체 Popoto Modem 인수",
+   "major": false,
+   "source": "OCBJ",
+   "url": "https://www.ocbj.com/technology/anduril-acquires-underwater-communications-firm/"
+  },
+  {
+   "date": "2026-10-05",
+   "month": 10,
+   "day": "10.5",
+   "kind": "수주와 사업",
+   "text": "육군 NGC2 확대 계약(최대 18억 달러)",
+   "major": false,
+   "source": "DefenseScoop",
+   "url": "https://defensescoop.com/2026/10/06/army-awards-anduril-1-8b-contract-expand-ngc2/"
+  },
+  {
+   "date": "2026-10-06",
+   "month": 10,
+   "day": "10.6",
+   "kind": "수주와 사업",
+   "text": "Arsenal-2 발표와 해군 계약(최대 29억 달러)",
+   "major": true,
+   "source": "DefenseScoop",
+   "url": "https://defensescoop.com/2026/10/06/white-house-anduril-announce-new-shipyard-baltimore-county/"
+  },
+  {
+   "date": "2026-10-12",
+   "month": 10,
+   "day": "10.12",
+   "kind": "제품과 시험",
+   "text": "요격 미사일 Steelfin 공개",
+   "major": false,
+   "source": "Breaking Defense",
+   "url": "https://breakingdefense.com/2026/10/anduril-unveils-steelfin-interceptor-as-cheaper-option-to-pac-3-missiles/"
+  },
+  {
+   "date": "2026-10-13",
+   "month": 10,
+   "day": "10.13",
+   "kind": "자금과 몸값",
+   "text": "직원 주식 매각 개시(약 900억 달러 기준)",
+   "major": true,
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/anduril-employee-tender-offer-90bn-valuation"
+  },
+  {
+   "date": "2026-10-27",
+   "month": 10,
+   "day": "10.27",
+   "kind": "제품과 시험",
+   "text": "미국 조립 노트북 BlueChip 발표",
+   "major": false,
+   "source": "DefenseScoop",
+   "url": "https://defensescoop.com/2026/10/27/anduril-palmer-luckey-bluechip-computers-qualcomm/"
+  },
+  {
+   "date": "2026-11-12",
+   "month": 11,
+   "day": "11.12",
+   "kind": "수주와 사업",
+   "text": "공군 컨테이너 미사일 발사대 2,000만 달러",
+   "major": false,
+   "source": "Breaking Defense",
+   "url": "https://breakingdefense.com/2026/12/going-camping-air-force-shares-timeline-for-low-cost-containerized-missile-program/"
+  },
+  {
+   "date": "2026-11-12",
+   "month": 11,
+   "day": "11.12",
+   "kind": "제품과 시험",
+   "text": "울산에서 HD현대 건조 무인수상함 진수",
+   "major": true,
+   "source": "OCBJ",
+   "url": "https://www.ocbj.com/defense-2/hyundai-anduril-launch-first-joint-military-boat-korea-herald/"
+  },
+  {
+   "date": "2026-11-16",
+   "month": 11,
+   "day": "11.16",
+   "kind": "자금과 몸값",
+   "text": "Steckman 사장, 수년 내 상장 언급",
+   "major": false,
+   "source": "OCBJ",
+   "url": "https://www.ocbj.com/defense-2/anduril-industries-reportedly-eyeing-ipo-within-2-years/"
+  },
+  {
+   "date": "2026-11-23",
+   "month": 11,
+   "day": "11.23",
+   "kind": "차질과 논란",
+   "text": "Project Meridian 소송, 법원이 기록 보존 명령",
+   "major": false,
+   "source": "Federal News Network",
+   "url": "https://federalnewsnetwork.com/litigation/2026/11/pentagon-sued-over-its-project-meridian-advisory-committee/"
+  },
+  {
+   "date": "2026-11-24",
+   "month": 11,
+   "day": "11.24",
+   "kind": "수주와 사업",
+   "text": "Raytheon의 해상발사 핵 순항미사일 팀에 합류",
+   "major": false,
+   "source": "Benzinga",
+   "url": "https://www.benzinga.com/news/contracts/26/11/63690482/raytheon-taps-anduril-for-nuclear-missile-work-as-ai-era-startups-challenge-defense-primes"
+  },
+  {
+   "date": "2026-12-02",
+   "month": 12,
+   "day": "12.2",
+   "kind": "수주와 사업",
+   "text": "폴란드 PGZ와 판매와 기술이전 합의",
+   "major": false,
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/04/poland-anduril-barracuda-missiles/"
+  },
+  {
+   "date": "2026-12-03",
+   "month": 12,
+   "day": "12.3",
+   "kind": "수주와 사업",
+   "text": "로켓모터 2차 공급원으로 Ursa Major 계약",
+   "major": false,
+   "source": "Breaking Defense",
+   "url": "https://breakingdefense.com/2026/12/anduril-picks-ursa-major-as-second-solid-rocket-motor-source-for-mystery-missile/"
+  },
+  {
+   "date": "2026-12-03",
+   "month": 12,
+   "day": "12.3",
+   "kind": "수주와 사업",
+   "text": "우주군 지휘통제 데이터 계층 시제(Hydra) 선정",
+   "major": false,
+   "source": "DefenseScoop",
+   "url": "https://defensescoop.com/2026/12/04/diu-space-force-tap-3-companies-tactical-c2-prototyping/"
+  },
+  {
+   "date": "2026-12-03",
+   "month": 12,
+   "day": "12.3",
+   "kind": "수주와 사업",
+   "text": "텔아비브 사무소 개설 계획",
+   "major": false,
+   "source": "Times of Israel",
+   "url": "https://www.timesofisrael.com/us-defense-contractor-anduril-set-to-open-tel-aviv-office-to-tap-local-tech/"
+  },
+  {
+   "date": "2026-12-07",
+   "month": 12,
+   "day": "12.5~7",
+   "kind": "수주와 사업",
+   "text": "MQ-9 후속기 시제 계약",
+   "major": false,
+   "source": "DefenseScoop",
+   "url": "https://defensescoop.com/2026/12/07/air-force-diu-mma-competition-7-new-awards/"
+  },
+  {
+   "date": "2026-12-10",
+   "month": 12,
+   "day": "12.10",
+   "kind": "수주와 사업",
+   "text": "영국 Project NYX 수주(2,700만 파운드)",
+   "major": false,
+   "source": "Breaking Defense",
+   "url": "https://breakingdefense.com/2026/12/uk-selects-anduril-for-apache-drone-wingman-project/"
+  },
+  {
+   "date": "2026-12-11",
+   "month": 12,
+   "day": "12월",
+   "kind": "제품과 시험",
+   "text": "F-15EX가 지휘한 Fury가 비행 표적에 미사일 발사",
+   "major": false,
+   "source": "DefenseScoop",
+   "url": "https://defensescoop.com/2026/12/14/f-15-tasks-anduril-cca-drone-missile-live-fire-program-first/"
+  },
+  {
+   "date": "2026-12-12",
+   "month": 12,
+   "day": "12.12",
+   "kind": "정책과 예산",
+   "text": "임시예산 서명(2027년 3월 19일까지)",
+   "major": false,
+   "source": "SpacePolicyOnline",
+   "url": "https://spacepolicyonline.com/news/shutdown-averted-as-senate-approves-cr-through-march-19-2027/"
+  },
+  {
+   "date": "2026-12-17",
+   "month": 12,
+   "day": "12.17",
+   "kind": "자금과 몸값",
+   "text": "1,050억 달러 이상 평가의 조달 보도, 회사는 추측이라고 반응",
+   "major": false,
+   "source": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/18/defense-startup-anduril-is-raising-at-over-105-billion/"
+  },
+  {
+   "date": "2026-12-20",
+   "month": 12,
+   "day": "12.20",
+   "kind": "정책과 예산",
+   "text": "FY2027 국방수권법 상원에서 불발",
+   "major": true,
+   "source": "Fortune",
+   "url": "https://fortune.com/2026/12/20/pete-hegseth-pentagon-budget-congress-ndaa-defense-authorization-act-military-pay-raises-trump-battleship/"
+  }
+ ],
+ "meta": [
+  {
+   "label": "기준일",
+   "value": "2026-12-25"
+  },
+  {
+   "label": "만든 방법",
+   "value": "공개 보도와 공시를 조사해 정리한 보고서(Anduril 기업 심층 분석)에서 옮긴 값. 행마다 출처 이름(source)과 주소(url)가 있다."
+  }
+ ]
+}

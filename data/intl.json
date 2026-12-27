@@ -1,0 +1,114 @@
+{
+ "rows": [
+  {
+   "country": "쿠웨이트",
+   "program": "대드론 통합 패키지",
+   "value": 19.8,
+   "scale": "최대 19.8억 달러",
+   "stage": "승인만(미계약)",
+   "status": "미 국무부 승인 단계, 서명된 계약은 미확인",
+   "source": "Breaking Defense",
+   "url": "https://breakingdefense.com/2026/06/us-approves-2b-sale-of-anduril-counter-drone-systems-to-kuwait/"
+  },
+  {
+   "country": "호주",
+   "program": "Ghost Shark 정식 사업",
+   "value": 11,
+   "scale": "5년 17억 호주달러(약 11억 달러)",
+   "stage": "계약과 인도 진행 중",
+   "status": "시드니 공장에서 양산 중",
+   "source": "InnovationAus",
+   "url": "https://www.innovationaus.com/1-7bn-defence-deal-propels-ghost-shark-robo-subs-into-production/"
+  },
+  {
+   "country": "대만",
+   "program": "Altius 2,032대(2차)",
+   "value": 8.47,
+   "scale": "약 8.47억 달러",
+   "stage": "계약과 인도 진행 중",
+   "status": "2026년 8월 계약, 2033년 6월까지 인도",
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/08/28/taiwan-acquires-anduril-altius/"
+  },
+  {
+   "country": "대만",
+   "program": "Altius-600M 291대(1차)",
+   "value": 3.0,
+   "scale": "약 3억 달러",
+   "stage": "인도 완료",
+   "status": "2025년 8월부터 약 일곱 달에 걸쳐 모두 인도",
+   "source": "미 국방안보협력국(DSCA)",
+   "url": "https://www.dsca.mil/press-media/major-arms-sales/taipei-economic-and-cultural-representative-office-united-states-34"
+  },
+  {
+   "country": "UAE",
+   "program": "EDGE와의 생산 합작, Omen 50대 주문",
+   "value": 2.0,
+   "scale": "EDGE 투자 약 2억 달러",
+   "stage": "합작과 투자",
+   "status": "본격 양산 목표는 2028년 말",
+   "source": "FlightGlobal",
+   "url": "https://www.flightglobal.com/military-uavs/edge-and-anduril-pair-to-produce-unmanned-systems-in-the-uae/165274.article"
+  },
+  {
+   "country": "영국",
+   "program": "Project NYX, 우크라이나 지원용 Altius",
+   "value": null,
+   "scale": "NYX 2,700만 파운드, 누적 수주 1억 파운드 미만",
+   "stage": "계약과 인도 진행 중",
+   "status": "시제 단계, 현지 공장 없음",
+   "source": "Resilience Media",
+   "url": "https://resiliencemedia.co/anduril-uk-wins-27m-apache-drone-contract-amid-push-for-british-defence-investment/"
+  },
+  {
+   "country": "폴란드",
+   "program": "국영 PGZ의 Barracuda-500M 현지 생산",
+   "value": null,
+   "scale": "비공개",
+   "stage": "합의와 MOU",
+   "status": "판매와 기술이전 합의 체결, 폴란드군 발주 대기",
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/04/poland-anduril-barracuda-missiles/"
+  },
+  {
+   "country": "네덜란드와 NATO",
+   "program": "대드론 계약, 방공 지휘통제 데이터 플랫폼 평가",
+   "value": null,
+   "scale": "비공개",
+   "stage": "계약과 인도 진행 중",
+   "status": "진행 중",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/anduril-secures-dutch-contract-to-deliver-integrated-counter-drone-air-protection-systems/"
+  },
+  {
+   "country": "일본",
+   "program": "법인 설립, Nissan 옷파마 공장 인수 협상",
+   "value": null,
+   "scale": "비공개",
+   "stage": "합의와 MOU",
+   "status": "발표와 협상 단계",
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2025/12/04/anduril-opens-japan-office/"
+  },
+  {
+   "country": "한국",
+   "program": "HD현대중공업 무인수상함과 협약 네 건",
+   "value": null,
+   "scale": "비공개",
+   "stage": "합의와 MOU",
+   "status": "선체 한 척 진수, 한국군 판매 없음",
+   "source": "아시아투데이",
+   "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261210010004020"
+  }
+ ],
+ "meta": [
+  {
+   "label": "기준일",
+   "value": "2026-12-25"
+  },
+  {
+   "label": "만든 방법",
+   "value": "공개 보도와 공시를 조사해 정리한 보고서(Anduril 기업 심층 분석)에서 옮긴 값. 행마다 출처 이름(source)과 주소(url)가 있다."
+  }
+ ]
+}

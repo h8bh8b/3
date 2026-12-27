@@ -1,0 +1,104 @@
+{
+ "rows": [
+  {
+   "no": 1,
+   "target": "Area-I",
+   "date": "2021-04",
+   "when": "2021년 4월",
+   "capability": "발사관 사출형 무인기 Altius",
+   "source": "FedScoop",
+   "url": "https://fedscoop.com/anduril-buys-small-drone-company-expanding-innovative-tech-portfolio/"
+  },
+  {
+   "no": 2,
+   "target": "Copious Imaging",
+   "date": "2021-09",
+   "when": "2021년 9월",
+   "capability": "광역 수동 적외선 센서 Wisp",
+   "source": "Janes",
+   "url": "https://www.janes.com/defence-intelligence-insights/defence-news/air/anduril-industries-buys-sensor-firm-copious-imaging"
+  },
+  {
+   "no": 3,
+   "target": "Dive Technologies",
+   "date": "2022-02",
+   "when": "2022년 2월",
+   "capability": "자율 무인잠수정 Dive-LD",
+   "source": "Contrary Research",
+   "url": "https://research.contrary.com/company/anduril"
+  },
+  {
+   "no": 4,
+   "target": "Adranos",
+   "date": "2023-06",
+   "when": "2023년 6월",
+   "capability": "고체 로켓모터와 ALITEC 연료",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2023/06/26/andurils-teeing-up-to-take-larger-defense-market-share-with-latest-acquisition"
+  },
+  {
+   "no": 5,
+   "target": "Blue Force Technologies",
+   "date": "2023-09",
+   "when": "2023년 9월",
+   "capability": "자율 제트기 Fury와 복합재 제조",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2023/09/06/anduril-acquires-blue-force-technologies-the-company-behind-the-fury-unmanned-fighter-jet"
+  },
+  {
+   "no": 6,
+   "target": "Numerica의 레이더와 지휘통제 사업",
+   "date": "2025-01",
+   "when": "2025년 1월",
+   "capability": "Spyglass와 Spark 레이더, Mimir 소프트웨어",
+   "source": "Microwave Journal",
+   "url": "https://www.microwavejournal.com/articles/43250-anduril-acquires-radar-and-command-and-control-businesses-of-numerica-corporation"
+  },
+  {
+   "no": 7,
+   "target": "Klas",
+   "date": "2025-05",
+   "when": "2025년 5월",
+   "capability": "전술 엣지 컴퓨팅 Voyager, 더블린 거점",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/news/anduril-industries-acquire-klas-144853161.html"
+  },
+  {
+   "no": 8,
+   "target": "American Infrared Solutions",
+   "date": "2025-10",
+   "when": "2025년 10월",
+   "capability": "냉각식 적외선 카메라",
+   "source": "Washington Technology",
+   "url": "https://washingtontechnology.com/companies/2025/10/anduril-acquires-infrared-camera-manufacturer/408923/"
+  },
+  {
+   "no": 9,
+   "target": "ExoAnalytic Solutions",
+   "date": "2026-03",
+   "when": "2026년 3월(승인 대기)",
+   "capability": "망원경 400대 이상의 우주영역인식, 미사일 추적",
+   "source": "Breaking Defense",
+   "url": "https://breakingdefense.com/2026/03/anduril-to-buy-space-missile-tracking-firm-exoanalytic/"
+  },
+  {
+   "no": 10,
+   "target": "Popoto Modem",
+   "date": "2026-10",
+   "when": "2026년 10월",
+   "capability": "저가 수중 음향 모뎀",
+   "source": "OCBJ",
+   "url": "https://www.ocbj.com/technology/anduril-acquires-underwater-communications-firm/"
+  }
+ ],
+ "meta": [
+  {
+   "label": "기준일",
+   "value": "2026-12-25"
+  },
+  {
+   "label": "만든 방법",
+   "value": "공개 보도와 공시를 조사해 정리한 보고서(Anduril 기업 심층 분석)에서 옮긴 값. 행마다 출처 이름(source)과 주소(url)가 있다."
+  }
+ ]
+}

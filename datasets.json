@@ -1,0 +1,467 @@
+{
+ "acquisitions": {
+  "description": "발표 시점 순으로 정리한 인수와 얻은 역량. 인수가는 모두 미공개.",
+  "fixed": true,
+  "source": {
+   "format": "json",
+   "kind": "file",
+   "name": "acquisitions.json",
+   "url": "/_blob/da6132b66f91c757d95517588b1ffa6b"
+  },
+  "title": "인수 10건",
+  "updated": {
+   "at": "2026-12-25T04:43:26Z",
+   "by": "Claude"
+  }
+ },
+ "budget": {
+  "description": "행정부의 FY2027 요청이 기본 예산과 새 예산조정법 몫으로 어떻게 나뉘는지(억 달러).",
+  "fixed": true,
+  "source": {
+   "format": "json",
+   "kind": "file",
+   "name": "budget.json",
+   "url": "/_blob/8c690ca29296bdf0af0a5c6a55a8e294"
+  },
+  "title": "FY2027 예산 요청의 구성",
+  "updated": {
+   "at": "2026-12-24T18:51:21Z",
+   "by": "Claude"
+  }
+ },
+ "budget_progress": {
+  "description": "새 예산조정법으로 요청된 국방 의무지출과 2026년 8월 기준 의회 예산 결의안에 담긴 금액(억 달러).",
+  "fixed": true,
+  "source": {
+   "format": "json",
+   "kind": "file",
+   "name": "budget_progress.json",
+   "url": "/_blob/0abfafdf41b6e9837ebb92b9c2e15c5e"
+  },
+  "title": "조정법 요청과 의회 반영액",
+  "updated": {
+   "at": "2026-12-24T18:51:21Z",
+   "by": "Claude"
+  }
+ },
+ "calendar2027": {
+  "description": "2026년 말 기준으로 보도된 2027년 이후의 예정 사건.",
+  "fixed": true,
+  "source": {
+   "format": "json",
+   "kind": "file",
+   "name": "calendar2027.json",
+   "url": "/_blob/2afa12c255b7cd795f2bb94504b276af"
+  },
+  "title": "2027년 예정된 결정",
+  "updated": {
+   "at": "2026-12-25T06:50:08Z",
+   "by": "Claude"
+  }
+ },
+ "capex": {
+  "description": "자기 돈으로 짓는 시설의 회사 부담액, 주와 지방 인센티브, 시설에 연동된 정부 계약(억 달러).",
+  "fixed": true,
+  "source": {
+   "format": "json",
+   "kind": "file",
+   "name": "capex.json",
+   "url": "/_blob/083efc7b40891a79a145462b14927852"
+  },
+  "title": "공장 투자와 공공 지원",
+  "updated": {
+   "at": "2026-12-24T18:51:21Z",
+   "by": "Claude"
+  }
+ },
+ "contract_totals": {
+  "description": "추적 가능한 연방 계약의 한도 합계와 실제 발주 합계(억 달러, 2026년 12월 21일 조회), 그리고 누적 발주에서 차지하는 비중(%).",
+  "fixed": true,
+  "source": {
+   "format": "json",
+   "kind": "file",
+   "name": "contract_totals.json",
+   "url": "/_blob/ba203733de8c1f0917170ed8c523e9ef"
+  },
+  "title": "연방 계약 한도와 발주 합계",
+  "updated": {
+   "at": "2026-12-24T18:51:21Z",
+   "by": "Claude"
+  }
+ },
+ "contracts": {
+  "description": "미국 정부 주요 계약의 한도와 2026년 말까지 실제 집행된 금액(억 달러). 집행액이 빈 칸이면 공개된 수치가 없음.",
+  "fixed": true,
+  "source": {
+   "format": "json",
+   "kind": "file",
+   "name": "contracts.json",
+   "url": "/_blob/9384eec4060af592aecf2d563486e48e"
+  },
+  "title": "주요 계약의 한도와 집행",
+  "updated": {
+   "at": "2026-12-24T18:51:21Z",
+   "by": "Claude"
+  }
+ },
+ "defense_revenue": {
+  "description": "Defense News 100대 순위 기준 2025년 방산 매출(억 달러)과 Anduril의 2025년 매출.",
+  "fixed": true,
+  "source": {
+   "format": "json",
+   "kind": "file",
+   "name": "defense_revenue.json",
+   "url": "/_blob/0bd39dd3e16050b7e5013b6bc3c65e87"
+  },
+  "title": "2025년 방산 매출 비교",
+  "updated": {
+   "at": "2026-12-25T06:50:08Z",
+   "by": "Claude"
+  }
+ },
+ "events2026": {
+  "description": "2026년에 보도된 Anduril 관련 주요 사건과 그 성격. 분류는 Claude가 붙였음.",
+  "fixed": true,
+  "source": {
+   "format": "json",
+   "kind": "file",
+   "name": "events2026.json",
+   "url": "/_blob/50b3e55695bcddd96a7662a0aa639105"
+  },
+  "title": "2026년 월별 사건",
+  "updated": {
+   "at": "2026-12-25T06:50:08Z",
+   "by": "Claude"
+  }
+ },
+ "fed_agency": {
+  "description": "2026 회계연도 연방 계약 집행액을 구매 기관별로 나눈 값(억 달러).",
+  "fixed": true,
+  "source": {
+   "format": "json",
+   "kind": "file",
+   "name": "fed_agency.json",
+   "url": "/_blob/b4ab018a8e45736c755314581002067f"
+  },
+  "title": "FY2026 구매 기관별 집행액",
+  "updated": {
+   "at": "2026-12-25T04:43:26Z",
+   "by": "Claude"
+  }
+ },
+ "fed_fy": {
+  "description": "연방 지출 데이터(USAspending)를 집계한 추적 업체 수치(억 달러). 회계연도는 10월~9월. 기타거래협정(OTA), 기밀, 하도급은 빠져 있음.",
+  "fixed": true,
+  "source": {
+   "format": "json",
+   "kind": "file",
+   "name": "fed_fy.json",
+   "url": "/_blob/4a8c1595d11b92ccf8147d7cecdd57bc"
+  },
+  "title": "회계연도별 연방 계약 집행액",
+  "updated": {
+   "at": "2026-12-27T03:37:47Z",
+   "by": "Claude"
+  }
+ },
+ "gaps": {
+  "description": "조사 과정에서 출처끼리 어긋난 주요 수치와 이 리포트의 판단.",
+  "fixed": true,
+  "source": {
+   "format": "json",
+   "kind": "file",
+   "name": "gaps.json",
+   "url": "/_blob/ceb4225ef437f579347ec450afae4d15"
+  },
+  "title": "엇갈리는 수치",
+  "updated": {
+   "at": "2026-12-24T18:51:21Z",
+   "by": "Claude"
+  }
+ },
+ "headcount": {
+  "description": "회사가 밝힌 시점별 직원 수.",
+  "fixed": true,
+  "source": {
+   "format": "json",
+   "kind": "file",
+   "name": "headcount.json",
+   "url": "/_blob/5f698613cce2dd10940a114fa4c72b12"
+  },
+  "title": "직원 수 추이",
+  "updated": {
+   "at": "2026-12-24T18:51:21Z",
+   "by": "Claude"
+  }
+ },
+ "incidents": {
+  "description": "2025~2026년에 보도된 제품 시험, 생산, 운용상의 문제.",
+  "fixed": true,
+  "source": {
+   "format": "json",
+   "kind": "file",
+   "name": "incidents.json",
+   "url": "/_blob/abf5c27b048278013c665d5bed4cccdf"
+  },
+  "title": "보도된 시험과 운용 문제",
+  "updated": {
+   "at": "2026-12-24T18:51:21Z",
+   "by": "Claude"
+  }
+ },
+ "intl": {
+  "description": "나라별 핵심 사업과 2026년 말 상태. 금액은 보고서에 달러로 적힌 것만 넣었음(억 달러).",
+  "fixed": true,
+  "source": {
+   "format": "json",
+   "kind": "file",
+   "name": "intl.json",
+   "url": "/_blob/aab7408220f5437e51f8d58a94bf284b"
+  },
+  "title": "나라별 해외 사업",
+  "updated": {
+   "at": "2026-12-27T03:37:47Z",
+   "by": "Claude"
+  }
+ },
+ "korea": {
+  "description": "한국 상대별로 양해각서, 본 합의, 계약, 실물과 시연, 군 판매 가운데 어디까지 갔는지와 그 시점.",
+  "fixed": true,
+  "source": {
+   "format": "json",
+   "kind": "file",
+   "name": "korea.json",
+   "url": "/_blob/2f98ded7b7b2a6a61cb8f10ae13f745d"
+  },
+  "title": "한국 협력의 진행 단계",
+  "updated": {
+   "at": "2026-12-24T18:51:21Z",
+   "by": "Claude"
+  }
+ },
+ "market_caps": {
+  "description": "2026년 12월 하순 상장 방산업체 시가총액과 Anduril의 두 평가액(억 달러).",
+  "fixed": true,
+  "source": {
+   "format": "json",
+   "kind": "file",
+   "name": "market_caps.json",
+   "url": "/_blob/98b0a0d646579c2fed48af93437a9e33"
+  },
+  "title": "시가총액과 Anduril 몸값",
+  "updated": {
+   "at": "2026-12-25T06:50:08Z",
+   "by": "Claude"
+  }
+ },
+ "milestones": {
+  "description": "2017년 설립부터 2026년까지 해마다 한 줄로 줄인 연혁.",
+  "fixed": true,
+  "source": {
+   "format": "json",
+   "kind": "file",
+   "name": "milestones.json",
+   "url": "/_blob/7a913abc455d3b4cd780ba689a07dff8"
+  },
+  "title": "연도별 주요 사건",
+  "updated": {
+   "at": "2026-12-25T06:50:08Z",
+   "by": "Claude"
+  }
+ },
+ "multiples_in": {
+  "description": "기업가치와 매출(억 달러), 또는 보도된 배수. 배수는 이 값들로 계산.",
+  "fixed": true,
+  "source": {
+   "format": "json",
+   "kind": "file",
+   "name": "multiples_in.json",
+   "url": "/_blob/ec0fa7420f41662f9623e15baf37d4cf"
+  },
+  "title": "매출 대비 몸값 비교의 입력값",
+  "updated": {
+   "at": "2026-12-25T06:50:08Z",
+   "by": "Claude"
+  }
+ },
+ "order_mix": {
+  "description": "2019년 이후 연방 발주에서 두 대형 계약과 육군 전사 계약이 차지한다고 보도된 비중(%).",
+  "fixed": true,
+  "source": {
+   "format": "json",
+   "kind": "file",
+   "name": "order_mix.json",
+   "url": "/_blob/e7515159b4492851fb736d82f429918a"
+  },
+  "title": "누적 발주의 계약별 비중",
+  "updated": {
+   "at": "2026-12-24T18:51:21Z",
+   "by": "Claude"
+  }
+ },
+ "people": {
+  "description": "2026년 12월 기준 창업자와 주요 임원.",
+  "fixed": true,
+  "source": {
+   "format": "json",
+   "kind": "file",
+   "name": "people.json",
+   "url": "/_blob/acabe2065ccbe2ad37f8a358416a7de9"
+  },
+  "title": "창업자와 경영진",
+  "updated": {
+   "at": "2026-12-25T06:50:08Z",
+   "by": "Claude"
+  }
+ },
+ "pnl": {
+  "description": "보도된 2025년 수치와 2026년 전망(억 달러, %). 매출총이익과 영업비용은 외부 분석의 역산값.",
+  "fixed": true,
+  "source": {
+   "format": "json",
+   "kind": "file",
+   "name": "pnl.json",
+   "url": "/_blob/68f42bd3756ab51fd73ec97ef7358418"
+  },
+  "title": "2025년과 2026년 손익 지표",
+  "updated": {
+   "at": "2026-12-24T18:51:21Z",
+   "by": "Claude"
+  }
+ },
+ "production": {
+  "description": "제품별로 회사가 내건 생산 목표나 설계 능력과, 2026년에 보도된 실제 상황.",
+  "fixed": true,
+  "source": {
+   "format": "json",
+   "kind": "file",
+   "name": "production.json",
+   "url": "/_blob/11c55058dfc946de23bb94eadf55bed4"
+  },
+  "title": "생산 목표와 보도된 실적",
+  "updated": {
+   "at": "2026-12-24T18:51:21Z",
+   "by": "Claude"
+  }
+ },
+ "products": {
+  "description": "제품마다 2026년 말 보도된 상태. 1~4 단계 구분은 그 상태 설명을 바탕으로 Claude가 분류한 것이고 회사의 공식 구분이 아님.",
+  "fixed": true,
+  "source": {
+   "format": "json",
+   "kind": "file",
+   "name": "products.json",
+   "url": "/_blob/57347461e42f9e4af6abd20d15b1a7a7"
+  },
+  "title": "제품별 단계",
+  "updated": {
+   "at": "2026-12-25T04:43:26Z",
+   "by": "Claude"
+  }
+ },
+ "ratios": {
+  "description": "보도된 매출총이익률, 영업이익률, 연구개발 비중, 현금 관련 수치.",
+  "fixed": true,
+  "source": {
+   "format": "json",
+   "kind": "file",
+   "name": "ratios.json",
+   "url": "/_blob/6fbec370378f93732a4f2809afe69097"
+  },
+  "title": "마진과 현금 지표",
+  "updated": {
+   "at": "2026-12-25T06:50:08Z",
+   "by": "Claude"
+  }
+ },
+ "revenue": {
+  "description": "연도별 매출(억 달러)과 그 숫자의 확인 수준. 감사받은 수치는 없음.",
+  "fixed": true,
+  "source": {
+   "format": "json",
+   "kind": "file",
+   "name": "revenue.json",
+   "url": "/_blob/1300026af237aa21837abab15c49610c"
+  },
+  "title": "연도별 매출",
+  "updated": {
+   "at": "2026-12-25T04:43:26Z",
+   "by": "Claude"
+  }
+ },
+ "rounds": {
+  "description": "시드부터 Series H까지 조달액과 투자 후 기업가치(억 달러). 초기 세 라운드의 기업가치와 주당 가격은 데이터 업체 추정.",
+  "fixed": true,
+  "source": {
+   "format": "json",
+   "kind": "file",
+   "name": "rounds.json",
+   "url": "/_blob/8fee5ccffb3a5eb7e628486a72c0b829"
+  },
+  "title": "투자 라운드",
+  "updated": {
+   "at": "2026-12-25T06:50:08Z",
+   "by": "Claude"
+  }
+ },
+ "scorecard": {
+  "description": "2026년에 결과가 나왔거나 진행 중인 주요 경쟁과 그 결과.",
+  "fixed": true,
+  "source": {
+   "format": "json",
+   "kind": "file",
+   "name": "scorecard.json",
+   "url": "/_blob/712481f6434c6d3fdfe995477f3290a8"
+  },
+  "title": "2026년 수주 전적",
+  "updated": {
+   "at": "2026-12-25T06:50:08Z",
+   "by": "Claude"
+  }
+ },
+ "startup_values": {
+  "description": "2026년에 발표되거나 보도된 방산 스타트업의 기업가치(억 달러)와 시점.",
+  "fixed": true,
+  "source": {
+   "format": "json",
+   "kind": "file",
+   "name": "startup_values.json",
+   "url": "/_blob/d2a750644fd1f9dfe23250e7a9a740a6"
+  },
+  "title": "방산 스타트업 기업가치",
+  "updated": {
+   "at": "2026-12-25T06:50:08Z",
+   "by": "Claude"
+  }
+ },
+ "unit_prices": {
+  "description": "공개된 가격 목표나 계약 총액을 나눈 상한(만 달러)과 비교 대상 기존 무기의 가격. 계약 단가가 아님.",
+  "fixed": true,
+  "source": {
+   "format": "json",
+   "kind": "file",
+   "name": "unit_prices.json",
+   "url": "/_blob/965a083f323ee4944d471bde43ca9e39"
+  },
+  "title": "단가와 기존 무기 비교",
+  "updated": {
+   "at": "2026-12-24T18:51:21Z",
+   "by": "Claude"
+  }
+ },
+ "value_signals": {
+  "description": "2026년 5월 이후 나온 기업가치 수치(억 달러)와 그 성격. 신주를 발행해 가격이 매겨진 것은 Series H뿐.",
+  "fixed": true,
+  "source": {
+   "format": "json",
+   "kind": "file",
+   "name": "value_signals.json",
+   "url": "/_blob/d264abe3a730aaf359c01fd8d8ef914c"
+  },
+  "title": "Series H 이후 거론된 몸값",
+  "updated": {
+   "at": "2026-12-24T18:51:21Z",
+   "by": "Claude"
+  }
+ }
+}

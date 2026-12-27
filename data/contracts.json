@@ -1,0 +1,95 @@
+{
+ "rows": [
+  {
+   "contract": "육군 전사 계약",
+   "signed": "2026년 3월",
+   "ceiling": 200,
+   "obligated": 2.636,
+   "detail": "최장 10년, 14건 발주(12월 7일 기준)",
+   "source": "HigherGov(연방 계약 기록)",
+   "url": "https://www.highergov.com/idv/W9128Z26DA001/"
+  },
+  {
+   "contract": "해군 잠수함 부품(Arsenal-2)",
+   "signed": "2026년 10월",
+   "ceiling": 29,
+   "obligated": null,
+   "detail": "생산 성과가 입증돼야 지급, 공장 가동은 2030년",
+   "source": "USNI News",
+   "url": "https://news.usni.org/2026/10/06/anduril-to-build-submarine-component-facility"
+  },
+  {
+   "contract": "CBP 자율 감시탑",
+   "signed": "2020년 7월",
+   "ceiling": 20,
+   "obligated": 9.299,
+   "detail": "2025년 두 차례 증액, 25건 발주",
+   "source": "HigherGov(연방 계약 기록)",
+   "url": "https://www.highergov.com/idv/70B02C20D00000019/"
+  },
+  {
+   "contract": "SOCOM 대드론 통합",
+   "signed": "2022년 1월",
+   "ceiling": 19.18,
+   "obligated": 11.9,
+   "detail": "10년, 집행액은 11.7억~12.1억 달러 범위의 가운데 값",
+   "source": "HigherGov(연방 계약 기록)",
+   "url": "https://www.highergov.com/idv/H9240222D0001/"
+  },
+  {
+   "contract": "육군 NGC2 군단급 확대",
+   "signed": "2026년 9월",
+   "ceiling": 18,
+   "obligated": 1.628,
+   "detail": "선택 조항 포함 5년, 초기 배정액",
+   "source": "Defense News",
+   "url": "https://www.defensenews.com/industry/techwatch/2026/10/13/anduril-awarded-contract-to-expand-us-armys-next-gen-battlefield-command-system/"
+  },
+  {
+   "contract": "해병대 기지 대드론",
+   "signed": "2025년 3월",
+   "ceiling": 6.42,
+   "obligated": null,
+   "detail": "2035년 3월까지, 2025년부터 배치",
+   "source": "DefenseScoop",
+   "url": "https://defensescoop.com/2025/03/13/marine-corps-anduril-contract-defend-installations-small-uas-drones/"
+  },
+  {
+   "contract": "우주군 감시망 메시 네트워크",
+   "signed": "2024년 9월",
+   "ceiling": 2.0,
+   "obligated": 0.702,
+   "detail": "2026년 5월 한도 증액",
+   "source": "HigherGov(연방 계약 기록)",
+   "url": "https://www.highergov.com/idv/FA882024DB001/"
+  },
+  {
+   "contract": "해병대 MADIS 대드론 요격체",
+   "signed": "2024년 11월",
+   "ceiling": 2.0,
+   "obligated": null,
+   "detail": "5년, 진행 중",
+   "source": "Inside Unmanned Systems",
+   "url": "https://insideunmannedsystems.com/anduril-wins-200-million-contract-to-develop-cuas-for-the-marine-air-defense-integrated-system-madis/"
+  },
+  {
+   "contract": "핵안보청(NNSA) 대드론",
+   "signed": "2025년 11월",
+   "ceiling": 1.4,
+   "obligated": 0.427,
+   "detail": "5년, 핵 시설 네 곳",
+   "source": "HigherGov(연방 계약 기록)",
+   "url": "https://www.highergov.com/idv/89233126DNA000072/"
+  }
+ ],
+ "meta": [
+  {
+   "label": "기준일",
+   "value": "2026-12-25"
+  },
+  {
+   "label": "만든 방법",
+   "value": "공개 보도와 공시를 조사해 정리한 보고서(Anduril 기업 심층 분석)에서 옮긴 값. 행마다 출처 이름(source)과 주소(url)가 있다."
+  }
+ ]
+}

@@ -1,0 +1,221 @@
+{
+ "rows": [
+  {
+   "product": "Lattice",
+   "domain": "소프트웨어",
+   "what": "센서와 타격 수단을 묶는 전장관리 소프트웨어",
+   "stage": 4,
+   "status": "육군 전사 계약과 NGC2의 중심, NATO 평가 대상",
+   "source": "Defense News",
+   "url": "https://www.defensenews.com/industry/techwatch/2026/10/13/anduril-awarded-contract-to-expand-us-armys-next-gen-battlefield-command-system/"
+  },
+  {
+   "product": "Fury(FQ-44A)",
+   "domain": "공중",
+   "what": "공군 CCA용 무인 전투기",
+   "stage": 3,
+   "status": "6월 양산 계약, 7월 오하이오산 1호기. 본격 양산은 FY2027 예산 대기",
+   "source": "ASDNews",
+   "url": "https://asdnews.com/news/defense/2026/12/16/fury-1st-flight-combat-capability-406-days"
+  },
+  {
+   "product": "Barracuda-500",
+   "domain": "공중",
+   "what": "저가 순항미사일",
+   "stage": 3,
+   "status": "육군, 공군과 다년 기본합의, 2026년 생산 시작, 첫 인도는 2027년",
+   "source": "Defense News",
+   "url": "https://www.defensenews.com/industry/techwatch/2026/05/15/us-army-to-receive-thousands-of-barracuda-500m-cruise-missiles-in-anduril-deal/"
+  },
+  {
+   "product": "Altius-600/700",
+   "domain": "공중",
+   "what": "발사관 사출형 정찰 겸 자폭 무인기",
+   "stage": 4,
+   "status": "대만 291대 인도 완료, 2,032대 추가 계약",
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/08/28/taiwan-acquires-anduril-altius/"
+  },
+  {
+   "product": "Ghost-X",
+   "domain": "공중",
+   "what": "소형 정찰 헬기형 무인기",
+   "stage": 4,
+   "status": "미 육군 중대급 무인기로 배치, 2026년 4월 추가 발주",
+   "source": "Army Recognition",
+   "url": "https://armyrecognition.com/news/aerospace-news/2026/u-s-army-awards-16-8m-for-new-ghost-x-isr-drones-with-hd45lp-sensors-to-enhance-tactical-recon-units"
+  },
+  {
+   "product": "Bolt-M",
+   "domain": "공중",
+   "what": "병사 휴대형 자폭 드론",
+   "stage": 3,
+   "status": "해병대 600대 이상 인도 중, 월 120대 생산",
+   "source": "TWZ",
+   "url": "https://www.twz.com/uncategorized/inside-andurils-bolt-m-kamikaze-drone-program"
+  },
+  {
+   "product": "Omen",
+   "domain": "공중",
+   "what": "하이브리드 전기 수직이착륙 무인기",
+   "stage": 2,
+   "status": "UAE가 50대 주문, 본격 양산 목표는 2028년 말",
+   "source": "Breaking Defense",
+   "url": "https://breakingdefense.com/2025/11/anduril-edge-ink-joint-venture-for-drone-sales/"
+  },
+  {
+   "product": "Thunder",
+   "domain": "공중",
+   "what": "공격헬기와 짝을 이루는 무인 틸트로터",
+   "stage": 1,
+   "status": "2026년 7월 공개된 개념, 2027년 초도비행 목표",
+   "source": "Breaking Defense",
+   "url": "https://breakingdefense.com/2026/07/anduril-reveals-thunder-a-loyal-wingman-drone-for-helicopters/"
+  },
+  {
+   "product": "Anvil",
+   "domain": "방공과 대드론",
+   "what": "드론을 들이받는 요격 쿼드콥터",
+   "stage": 4,
+   "status": "북부사령부 이동식 대드론 키트로 운용",
+   "source": "Army Times",
+   "url": "https://www.armytimes.com/news/your-military/2026/03/20/us-countered-drone-threat-over-strategic-installation-in-early-hours-of-operation-epic-fury-guillot"
+  },
+  {
+   "product": "Roadrunner",
+   "domain": "방공과 대드론",
+   "what": "회수해 다시 쓰는 제트 요격체",
+   "stage": 3,
+   "status": "500발 이상 발주, 전투 평가 배치",
+   "source": "TWZ",
+   "url": "https://www.twz.com/air/andurils-roadrunner-drone-hunting-drone-gets-expanded-order-from-pentagon"
+  },
+  {
+   "product": "Steelfin",
+   "domain": "방공과 대드론",
+   "what": "모듈식 지대공 요격 미사일",
+   "stage": 1,
+   "status": "2026년 10월 공개, 2027년 비행시험",
+   "source": "TWZ",
+   "url": "https://www.twz.com/land/anduril-unveils-steelfin-family-of-modular-surface-to-air-missiles"
+  },
+  {
+   "product": "Sentry 감시탑",
+   "domain": "센서와 전자전",
+   "what": "자율 감시탑",
+   "stage": 4,
+   "status": "400기 이상 운용, CBP가 장거리형 200기 이상 추가 주문",
+   "source": "Anduril",
+   "url": "https://www.anduril.com/llms.txt"
+  },
+  {
+   "product": "Pulsar",
+   "domain": "센서와 전자전",
+   "what": "전자전 장비",
+   "stage": 4,
+   "status": "생산 라인을 연 500대에서 1,000대로 확장",
+   "source": "Soldier Systems",
+   "url": "https://soldiersystems.net/2026/06/29/surge-capacity-how-anduril-delivered-a-month-of-production-in-a-week/"
+  },
+  {
+   "product": "Wisp, Spark, Spyglass",
+   "domain": "센서와 전자전",
+   "what": "적외선 센서와 대드론 레이더",
+   "stage": 4,
+   "status": "대드론 묶음 상품에 통합돼 판매",
+   "source": "Anduril",
+   "url": "https://www.anduril.com/llms.txt"
+  },
+  {
+   "product": "Ghost Shark",
+   "domain": "해양",
+   "what": "호주 해군용 초대형 무인잠수정",
+   "stage": 4,
+   "status": "17억 호주달러 정식 사업, 시드니 공장에서 양산",
+   "source": "InnovationAus",
+   "url": "https://www.innovationaus.com/1-7bn-defence-deal-propels-ghost-shark-robo-subs-into-production/"
+  },
+  {
+   "product": "Dive-LD",
+   "domain": "해양",
+   "what": "대형 자율 무인잠수정",
+   "stage": 3,
+   "status": "생산 중, 최대 생산 능력 도달은 2027년 말로 지연",
+   "source": "Defense Daily",
+   "url": "https://www.defensedaily.com/anduril-ramping-up-undersea-drone-production-line-through-2027-aims-to-ready-extra-large-production-line-by-end-of-year/navy-usmc/"
+  },
+  {
+   "product": "Dive-XL",
+   "domain": "해양",
+   "what": "초대형 자율 무인잠수정",
+   "stage": 2,
+   "status": "2026년 3월 미 해군 시제 사업(CAMP)에 선정",
+   "source": "Breaking Defense",
+   "url": "https://breakingdefense.com/2026/03/diu-navy-tap-anduril-to-prototype-dive-xl-autonomous-submarine"
+  },
+  {
+   "product": "Copperhead",
+   "domain": "해양",
+   "what": "어뢰형 수중 자폭체",
+   "stage": 2,
+   "status": "시험 단계, 발표된 구매자 없음",
+   "source": "The Aviationist",
+   "url": "https://theaviationist.com/2026/04/27/anduril-shows-copperhead-500m-autonomous-underwater-munitions-testing/"
+  },
+  {
+   "product": "Menace, Voyager",
+   "domain": "지휘통제와 병사",
+   "what": "이동식 지휘소와 전술 엣지 컴퓨팅",
+   "stage": 4,
+   "status": "해병대 경량 지휘소의 연산과 통신 기반",
+   "source": "ASDNews",
+   "url": "https://www.asdnews.com/news/defense/2026/11/13/smarter-lighter-command-post-more-distributed-marine-corps"
+  },
+  {
+   "product": "EagleEye와 SBMC 헤드셋",
+   "domain": "지휘통제와 병사",
+   "what": "병사용 혼합현실 헬멧과 안경",
+   "stage": 2,
+   "status": "2단계 시제 170대, 2027년 초 시험. 생산 결정은 FY2028 가능",
+   "source": "DefenseScoop",
+   "url": "https://defensescoop.com/2026/08/17/anduril-tech-soldier-borne-mission-command-program/"
+  },
+  {
+   "product": "고체 로켓모터",
+   "domain": "추진과 우주",
+   "what": "전술 미사일용 추진기관",
+   "stage": 2,
+   "status": "설계 능력 연 6,000기 이상. 양산 개시 여부는 회사와 소식통 주장이 엇갈림",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/anduril-rocket-motor-explosion-mississippi"
+  },
+  {
+   "product": "위성 Anduril-26",
+   "domain": "추진과 우주",
+   "what": "첫 자체 통합 위성과 우주 탑재체",
+   "stage": 2,
+   "status": "2026년 7월 7일 발사, 8월 궤도 운용 확인",
+   "source": "Aviation Week",
+   "url": "https://aviationweek.com/space/satellites/andurils-first-fully-integrated-satellite-now-orbit"
+  },
+  {
+   "product": "BlueChip",
+   "domain": "추진과 우주",
+   "what": "미국 조립 노트북",
+   "stage": 1,
+   "status": "시제품 존재, 2027년 주문 개시",
+   "source": "Qualcomm",
+   "url": "https://www.qualcomm.com/news/releases/2026/10/anduril-and-qualcomm-unveil-bluechip-to-rebuild-american-compute"
+  }
+ ],
+ "meta": [
+  {
+   "label": "기준일",
+   "value": "2026-12-25"
+  },
+  {
+   "label": "만든 방법",
+   "value": "공개 보도와 공시를 조사해 정리한 보고서(Anduril 기업 심층 분석)에서 옮긴 값. 행마다 출처 이름(source)과 주소(url)가 있다."
+  }
+ ]
+}

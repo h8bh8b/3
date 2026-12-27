@@ -1,0 +1,41 @@
+{
+ "rows": [
+  {
+   "facility": "Arsenal-2(메릴랜드, 잠수함 부품)",
+   "own": 37,
+   "incentive": 5,
+   "linked_contract": 29,
+   "detail": "2026년 10월 발표, 2030년 가동. 해군 계약은 생산 성과에 연동해 최대 29억 달러, 인센티브 약 5억 달러 중 7,500만 달러는 주의회 표결 대기",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/anduril-3-7bn-shipyard-baltimore-virginia-class-submarines"
+  },
+  {
+   "facility": "Arsenal-1(오하이오, Fury 등)",
+   "own": 10,
+   "incentive": 7.6,
+   "linked_contract": 0,
+   "detail": "약 10억 달러 사업(약정 9.1억 달러). 오하이오주 세액공제 약 4.5억 달러와 JobsOhio 보조금 3.1억 달러",
+   "source": "Axios",
+   "url": "https://www.axios.com/local/columbus/2025/01/31/anduril-arsenal-1-project-plant-ohio-tax-breaks"
+  },
+  {
+   "facility": "롱비치 캠퍼스(캘리포니아)",
+   "own": 10,
+   "incentive": 0.5,
+   "linked_contract": 0,
+   "detail": "2027년 중반 완공 목표. 캘리포니아주 세액공제 5,000만 달러는 2026년 12월 위원회 표결 상정",
+   "source": "캘리포니아 GO-Biz",
+   "url": "https://business.ca.gov/governor-newsom-highlights-anduril-industries-1-billion-expansion-in-southern-california"
+  }
+ ],
+ "meta": [
+  {
+   "label": "기준일",
+   "value": "2026-12-25"
+  },
+  {
+   "label": "만든 방법",
+   "value": "공개 보도와 공시를 조사해 정리한 보고서(Anduril 기업 심층 분석)에서 옮긴 값. 행마다 출처 이름(source)과 주소(url)가 있다."
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "rows": [
+  {
+   "partner": "HD현대중공업",
+   "mou": "2025년 4월",
+   "agreement": "2025년 8월",
+   "contract": "2025년 11월",
+   "hardware": "2026년 11월 진수",
+   "sale": "",
+   "reached": 4,
+   "status": "600톤급 무인수상함이 울산에서 진수, 2027년 2월 인도 예정. 두 회사 자체 자금이고 해군 발주는 없음",
+   "source": "아시아투데이",
+   "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261210010004020"
+  },
+  {
+   "partner": "대한항공",
+   "mou": "2025년 4월",
+   "agreement": "2025년 8월",
+   "contract": "",
+   "hardware": "2026년 4월 시연",
+   "sale": "",
+   "reached": 2,
+   "status": "대한항공 무인기 3대가 Lattice로 자율 비행. 면허생산 계약이나 공장은 보도 없음",
+   "source": "한국경제TV",
+   "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612010124"
+  },
+  {
+   "partner": "현대로템",
+   "mou": "2026년 5월",
+   "agreement": "",
+   "contract": "",
+   "hardware": "",
+   "sale": "",
+   "reached": 1,
+   "status": "AI 기반 지휘통제 양해각서 단계",
+   "source": "현대자동차그룹 뉴스룸",
+   "url": "https://www.hyundaimotorgroup.com/ko/news/hyundai-rotem-anduril-ai-command-control-system"
+  },
+  {
+   "partner": "LIG넥스원",
+   "mou": "2025년 4월",
+   "agreement": "",
+   "contract": "",
+   "hardware": "",
+   "sale": "",
+   "reached": 1,
+   "status": "유도무기 등 포괄 양해각서 뒤 후속 보도 없음",
+   "source": "머니S",
+   "url": "https://www.sidae.com/article/2025040313395570848"
+  },
+  {
+   "partner": "방위사업청",
+   "mou": "2025년 4월",
+   "agreement": "",
+   "contract": "",
+   "hardware": "",
+   "sale": "",
+   "reached": 1,
+   "status": "사업이나 구매 보도 없음",
+   "source": "이투데이",
+   "url": "https://www.etoday.co.kr/news/view/2489593"
+  },
+  {
+   "partner": "한국군",
+   "mou": "",
+   "agreement": "",
+   "contract": "",
+   "hardware": "",
+   "sale": "",
+   "reached": 0,
+   "status": "판매 없음. 2028년께 공군 무인기 소요에 대한항공과 공동 입찰 준비",
+   "source": "ZDNet Korea",
+   "url": "https://zdnet.co.kr/view/?no=20260507155733"
+  }
+ ],
+ "meta": [
+  {
+   "label": "기준일",
+   "value": "2026-12-25"
+  },
+  {
+   "label": "만든 방법",
+   "value": "공개 보도와 공시를 조사해 정리한 보고서(Anduril 기업 심층 분석)에서 옮긴 값. 행마다 출처 이름(source)과 주소(url)가 있다."
+  }
+ ]
+}

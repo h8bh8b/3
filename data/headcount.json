@@ -1,0 +1,56 @@
+{
+ "rows": [
+  {
+   "date": "2020-09-01",
+   "label": "2020년 9월",
+   "employees": 270,
+   "source": "OCBJ",
+   "url": "https://www.ocbj.com/manufacturing/anduril-expansion-heads-boston-london/"
+  },
+  {
+   "date": "2022-12-01",
+   "label": "2022년 12월",
+   "employees": 1100,
+   "source": "Built In LA",
+   "url": "https://www.builtinla.com/articles/anduril-raises-1b-8b-valuation"
+  },
+  {
+   "date": "2024-09-01",
+   "label": "2024년 9월",
+   "employees": 3500,
+   "source": "Fortune",
+   "url": "https://fortune.com/2024/09/06/defense-tech-startup-anduril-hiring-manufacturing-capacity-us-air-force-fighter-jets/"
+  },
+  {
+   "date": "2026-01-01",
+   "label": "2026년 1월",
+   "employees": 7000,
+   "source": "캘리포니아 GO-Biz",
+   "url": "https://business.ca.gov/governor-newsom-highlights-anduril-industries-1-billion-expansion-in-southern-california"
+  },
+  {
+   "date": "2026-06-01",
+   "label": "2026년 6월",
+   "employees": 9360,
+   "source": "OCBJ",
+   "url": "https://www.ocbj.com/defense-2/anduril-says-company-workforce-12k-and-growing/"
+  },
+  {
+   "date": "2026-11-01",
+   "label": "2026년 11월",
+   "employees": 12000,
+   "source": "OCBJ",
+   "url": "https://www.ocbj.com/defense-2/anduril-says-company-workforce-12k-and-growing/"
+  }
+ ],
+ "meta": [
+  {
+   "label": "기준일",
+   "value": "2026-12-25"
+  },
+  {
+   "label": "만든 방법",
+   "value": "공개 보도와 공시를 조사해 정리한 보고서(Anduril 기업 심층 분석)에서 옮긴 값. 행마다 출처 이름(source)과 주소(url)가 있다."
+  }
+ ]
+}

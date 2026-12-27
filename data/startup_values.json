@@ -1,0 +1,104 @@
+{
+ "rows": [
+  {
+   "company": "Anduril(직원 주식 매각 기준)",
+   "value": 900,
+   "when": "2026년 10월",
+   "who": "Anduril",
+   "note": "구주 매각 가격 기준",
+   "source": "OCBJ",
+   "url": "https://www.ocbj.com/newsletter-feed/anduril-employee-tender-offer-would-value-co-at-90b-cnbc/"
+  },
+  {
+   "company": "Anduril(Series H)",
+   "value": 610,
+   "when": "2026년 5월",
+   "who": "Anduril",
+   "note": "신주 발행 라운드",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/05/13/anduril-raises-5b-doubles-valuation-to-61b/"
+  },
+  {
+   "company": "Shield AI",
+   "value": 288,
+   "when": "2026년 11월",
+   "who": "비교",
+   "note": "Echodyne 인수 자금용 Series H. 3월 Series G는 127억 달러",
+   "source": "Janes",
+   "url": "https://www.janes.com/defence-intelligence-insights/defence-news/c4isr/shield-ai-finalises-agreement-to-acquire-echodyne"
+  },
+  {
+   "company": "Helsing(독일)",
+   "value": 180,
+   "when": "2026년 7월",
+   "who": "비교",
+   "note": "18억 달러 조달",
+   "source": "Defense News",
+   "url": "https://www.defensenews.com/global/europe/2026/07/13/helsing-raises-18-billion-in-europe"
+  },
+  {
+   "company": "Castelion",
+   "value": 130,
+   "when": "2026년 8월",
+   "who": "비교",
+   "note": "극초음속 미사일",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/castelion-1bn-series-c-13bn-hypersonic-blackbeard"
+  },
+  {
+   "company": "Saronic",
+   "value": 92.5,
+   "when": "2026년 3월",
+   "who": "비교",
+   "note": "무인 함정",
+   "source": "TechStartups",
+   "url": "https://techstartups.com/2026/03/31/autonomous-ship-startup-saronic-raises-1-75b-at-9-25b-valuation-to-scale-ai-powered-naval-fleet-for-u-s-military/"
+  },
+  {
+   "company": "Chaos Industries",
+   "value": 82.5,
+   "when": "2026년 12월",
+   "who": "비교",
+   "note": "협상 단계 보도",
+   "source": "Dealroom",
+   "url": "https://dealroom.co/news/info-1l231mb-drone-startup-chaos-industries-in-talks-for-8-25-billion-valuation/"
+  },
+  {
+   "company": "Quantum Systems(독일)",
+   "value": 80,
+   "when": "2026년 7월",
+   "who": "비교",
+   "note": "12월 110억 달러라는 보도도 있음",
+   "source": "Sifted",
+   "url": "https://sifted.eu/articles/quantum-systems-hits-11bn-valuation-with-fresh-funding/"
+  },
+  {
+   "company": "Hadrian",
+   "value": 78.7,
+   "when": "2026년 8월",
+   "who": "비교",
+   "note": "방산 제조",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/hadrian-1-37bn-series-d-7-87bn-defence-factories"
+  },
+  {
+   "company": "Skydio",
+   "value": 44,
+   "when": "2026년 4월",
+   "who": "비교",
+   "note": "소형 드론",
+   "source": "DroneXL",
+   "url": "https://dronexl.co/2026/04/23/skydio-110m-series-f-44-billion-valuation/"
+  }
+ ],
+ "meta": [
+  {
+   "label": "기준일",
+   "value": "2026-12-25"
+  },
+  {
+   "label": "만든 방법",
+   "value": "공개 보도와 공시를 조사해 정리한 보고서(Anduril 기업 심층 분석)에서 옮긴 값. 행마다 출처 이름(source)과 주소(url)가 있다."
+  }
+ ]
+}

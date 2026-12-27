@@ -1,0 +1,86 @@
+{
+ "rows": [
+  {
+   "key": "series_h",
+   "when": "5월 13일",
+   "date": "2026-05-13",
+   "label": "Series H(신주 발행)",
+   "low": 610,
+   "high": 610,
+   "kind": "확정",
+   "confirm": "회사 발표",
+   "source": "Reuters(Yahoo Finance 전재)",
+   "url": "https://finance.yahoo.com/news/us-defense-firm-anduril-raises-073253279.html"
+  },
+  {
+   "key": "talks_jul",
+   "when": "7월 24일",
+   "date": "2026-07-24",
+   "label": "신규 라운드 협상 보도",
+   "low": 1000,
+   "high": 1000,
+   "kind": "미확인",
+   "confirm": "익명 소식통 보도, 회사는 결정된 바 없다고 답변",
+   "source": "Reuters(Investing.com 전재)",
+   "url": "https://www.investing.com/news/economy-news/exclusivedefense-tech-company-anduril-in-talks-to-raise-funding-at-about-100-billion-valuation-4810948"
+  },
+  {
+   "key": "tender",
+   "when": "10월 13일~11월 9일",
+   "date": "2026-10-13",
+   "label": "직원 주식 매각(주당 94.80달러)",
+   "low": 900,
+   "high": 900,
+   "kind": "확정",
+   "confirm": "회사가 CNBC에 확인. 회사로 돈이 들어오지 않는 구주 매각이고 상한은 약 13억 달러",
+   "source": "OCBJ",
+   "url": "https://www.ocbj.com/newsletter-feed/anduril-employee-tender-offer-would-value-co-at-90b-cnbc/"
+  },
+  {
+   "key": "talks_oct",
+   "when": "10월 28일",
+   "date": "2026-10-28",
+   "label": "2027년 1분기 라운드 검토 보도",
+   "low": 1200,
+   "high": 1200,
+   "kind": "미확인",
+   "confirm": "The Information 보도",
+   "source": "Dealroom(The Information 인용)",
+   "url": "https://dealroom.co/news/167559-anduril-eyes-new-round-at-120b-nearly-double-its-may-valuation/"
+  },
+  {
+   "key": "talks_dec",
+   "when": "12월 17일",
+   "date": "2026-12-17",
+   "label": "2027년 1분기 조달 예고 보도",
+   "low": 1050,
+   "high": 1200,
+   "kind": "미확인",
+   "confirm": "Business Insider 보도, 회사는 추측이라고 반응",
+   "source": "24/7 Wall St.(Yahoo Finance 전재)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/defense-startup-anduril-raising-over-152304846.html"
+  },
+  {
+   "key": "forge",
+   "when": "12월 24일",
+   "date": "2026-12-24",
+   "label": "2차 시장 지표(Forge, 주당 131.69달러)",
+   "low": 1165,
+   "high": 1165,
+   "kind": "미확인",
+   "confirm": "파생 지표이며 실거래가가 아닐 수 있음",
+   "source": "Forge",
+   "url": "https://forgeglobal.com/anduril_stock"
+  }
+ ],
+ "meta": [
+  {
+   "label": "기준일",
+   "value": "2026-12-25"
+  },
+  {
+   "label": "만든 방법",
+   "value": "공개 보도와 공시를 조사해 정리한 보고서(Anduril 기업 심층 분석)에서 옮긴 값. 행마다 출처 이름(source)과 주소(url)가 있다."
+  }
+ ]
+}

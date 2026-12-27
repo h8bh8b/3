@@ -1,0 +1,70 @@
+{
+ "rows": [
+  {
+   "no": 1,
+   "when": "2025년 1월",
+   "what": "독일 호엔펠스 훈련장에서 Ghost-X 추락",
+   "source": "Reuters(KFGO 전재)",
+   "url": "https://kfgo.com/2025/11/27/exclusive-us-defense-firm-anduril-faces-setbacks-from-drone-crashes/"
+  },
+  {
+   "no": 2,
+   "when": "2025년 5월",
+   "what": "해군 훈련에서 Lattice로 움직이던 무인정 십여 척이 명령 불이행",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/news/defense-darling-anduril-grapples-military-113000515.html"
+  },
+  {
+   "no": 3,
+   "when": "2025년 8월",
+   "what": "Fury 지상 시험 중 엔진 손상, Anvil 시험이 오리건에서 22에이커 화재",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2025/11/27/andurils-autonomous-weapons-stumble-in-tests-and-combat-wsj-reports/"
+  },
+  {
+   "no": 4,
+   "when": "2025년 11월",
+   "what": "에글린 기지 공군 시험에서 Altius 추락 두 건",
+   "source": "Reuters(KFGO 전재)",
+   "url": "https://kfgo.com/2025/11/27/exclusive-us-defense-firm-anduril-faces-setbacks-from-drone-crashes/"
+  },
+  {
+   "no": 5,
+   "when": "2026년 3월",
+   "what": "WIRED: 로켓모터 공장의 화상 사고와 방사선 누출, Altius 라인 능력 미달(익명 37명 취재)",
+   "source": "WIRED(미러)",
+   "url": "https://diff.rmendes.net/diff/421"
+  },
+  {
+   "no": 6,
+   "when": "2026년 6월",
+   "what": "미시시피 로켓모터 시험대에서 모터 폭발",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/anduril-rocket-motor-explosion-mississippi"
+  },
+  {
+   "no": 7,
+   "when": "2026년 9월",
+   "what": "Dive-LD 무인잠수정이 호르무즈 해협 인근에서 이란에 나포",
+   "source": "DefenseScoop",
+   "url": "https://defensescoop.com/2026/09/08/us-militarys-anduril-dive-ld-drone-captured-by-iran/"
+  },
+  {
+   "no": 8,
+   "when": "2026년 여름~가을",
+   "what": "육군 NGC2 훈련에서 사막의 열과 구형 무전기 연동 문제",
+   "source": "Breaking Defense",
+   "url": "https://breakingdefense.com/2026/10/army-feels-growing-pains-as-it-integrates-anduril-ngc2-tech-with-older-comms/"
+  }
+ ],
+ "meta": [
+  {
+   "label": "기준일",
+   "value": "2026-12-25"
+  },
+  {
+   "label": "만든 방법",
+   "value": "공개 보도와 공시를 조사해 정리한 보고서(Anduril 기업 심층 분석)에서 옮긴 값. 행마다 출처 이름(source)과 주소(url)가 있다."
+  }
+ ]
+}

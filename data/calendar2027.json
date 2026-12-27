@@ -1,0 +1,84 @@
+{
+ "rows": [
+  {
+   "no": 1,
+   "when": "1월",
+   "what": "해병대 Pulsar-L 인도 개시",
+   "source": "DefenseScoop",
+   "url": "https://defensescoop.com/2026/09/28/marine-corps-awards-anduril-nearly-16m-for-pulsar-lite-ew-system-to-counter-drones/"
+  },
+  {
+   "no": 2,
+   "when": "1월 28일",
+   "what": "Project Meridian 결과 제출 기한",
+   "source": "IBTimes UK",
+   "url": "https://www.ibtimes.co.uk/judge-calls-elon-musk-pete-hegseths-pentagon-panel-entirely-opaque-orders-all-messages-1834749"
+  },
+  {
+   "no": 3,
+   "when": "1월 말~2월 초",
+   "what": "육군 헤드셋(SBMC) 2단계 시제 시험",
+   "source": "DefenseScoop",
+   "url": "https://defensescoop.com/2026/08/17/anduril-tech-soldier-borne-mission-command-program/"
+  },
+  {
+   "no": 4,
+   "when": "2월",
+   "what": "HD현대가 건조한 무인수상함의 Anduril 인도, 이후 미국 해역 시험",
+   "source": "아시아투데이",
+   "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261210010004020"
+  },
+  {
+   "no": 5,
+   "when": "1분기",
+   "what": "1,050억~1,200억 달러 평가의 신규 라운드(미확인)",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/defense-startup-anduril-raising-over-152304846.html"
+  },
+  {
+   "no": 6,
+   "when": "3월 19일",
+   "what": "임시예산 만료. 그 전까지 신규 양산 착수 제한",
+   "source": "SpacePolicyOnline",
+   "url": "https://spacepolicyonline.com/news/shutdown-averted-as-senate-approves-cr-through-march-19-2027/"
+  },
+  {
+   "no": 7,
+   "when": "상반기",
+   "what": "지상발사 Barracuda-500M 첫 인도, 영국 NYX 설계 공개",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/u-s-department-of-war-and-anduril-sign-agreement-for-mass-production-of-barracuda-500m-cruise-missiles/"
+  },
+  {
+   "no": 8,
+   "when": "여름까지",
+   "what": "CCA 첫 생산분 발주(예산 통과 전제), 임무 자율 소프트웨어 주 공급자 선정",
+   "source": "DefenseScoop",
+   "url": "https://defensescoop.com/2026/06/17/air-force-picks-anduril-general-atomics-to-build-first-operational-cca-drones/"
+  },
+  {
+   "no": 9,
+   "when": "2027년 중",
+   "what": "롱비치 캠퍼스 완공, BlueChip 주문 개시, Thunder 초도비행, Steelfin 비행시험",
+   "source": "Breaking Defense",
+   "url": "https://breakingdefense.com/2026/07/anduril-reveals-thunder-a-loyal-wingman-drone-for-helicopters/"
+  },
+  {
+   "no": 10,
+   "when": "4분기",
+   "what": "육군 IFPC 2차 요격체 경쟁(Boeing과 Anduril 팀 대 Lockheed Martin)",
+   "source": "Breaking Defense",
+   "url": "https://breakingdefense.com/2026/10/didnt-get-picked-for-ifpc-interceptor-competition-army-says-come-demo-anyway/"
+  }
+ ],
+ "meta": [
+  {
+   "label": "기준일",
+   "value": "2026-12-25"
+  },
+  {
+   "label": "만든 방법",
+   "value": "공개 보도와 공시를 조사해 정리한 보고서(Anduril 기업 심층 분석)에서 옮긴 값. 행마다 출처 이름(source)과 주소(url)가 있다."
+  }
+ ]
+}

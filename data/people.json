@@ -1,0 +1,77 @@
+{
+ "rows": [
+  {
+   "name": "Brian Schimpf",
+   "role": "공동창업자, CEO(2017년~)",
+   "note": "Palantir 엔지니어링 책임자 출신",
+   "source": "Anduril",
+   "url": "https://www.anduril.com/llms.txt"
+  },
+  {
+   "name": "Trae Stephens",
+   "role": "공동창업자, 이사회 의장",
+   "note": "Founders Fund 파트너 겸직",
+   "source": "Anduril",
+   "url": "https://www.anduril.com/llms.txt"
+  },
+  {
+   "name": "Palmer Luckey",
+   "role": "창업자(Founder)",
+   "note": "Oculus 창업자, CEO 직함은 없음",
+   "source": "Anduril",
+   "url": "https://www.anduril.com/llms.txt"
+  },
+  {
+   "name": "Matt Grimm",
+   "role": "공동창업자, COO",
+   "note": "Palantir 출신",
+   "source": "Anduril",
+   "url": "https://www.anduril.com/llms.txt"
+  },
+  {
+   "name": "Joe Chen",
+   "role": "공동창업자",
+   "note": "Oculus 출신, 현재 역할은 불분명",
+   "source": "Contrary Research",
+   "url": "https://research.contrary.com/company/anduril"
+  },
+  {
+   "name": "Christian Brose",
+   "role": "사장 겸 최고전략책임자",
+   "note": "2025년 1월 승진, 전 상원 군사위원회 수석보좌관",
+   "source": "OCBJ",
+   "url": "https://www.ocbj.com/defense-2/anduril-names-2-presidents/"
+  },
+  {
+   "name": "Matthew Steckman",
+   "role": "사장 겸 최고사업책임자",
+   "note": "2025년 1월 승진, 사업부와 매출 총괄",
+   "source": "OCBJ",
+   "url": "https://www.ocbj.com/defense-2/anduril-names-2-presidents/"
+  },
+  {
+   "name": "Babak Siavoshy",
+   "role": "CFO",
+   "note": "2018년 입사, 2023년 1월부터 CFO",
+   "source": "Contrary Research",
+   "url": "https://research.contrary.com/company/anduril"
+  },
+  {
+   "name": "Matthew Kaplan",
+   "role": "최고행정책임자(CAO)",
+   "note": "2025년 8월 승진, 인사, 보안, 인수 통합 담당",
+   "source": "GovCon Wire",
+   "url": "https://www.govconwire.com/articles/anduril-cao-matthew-kaplan-promotion-corporate-planning"
+  }
+ ],
+ "meta": [
+  {
+   "label": "기준일",
+   "value": "2026-12-25"
+  },
+  {
+   "label": "만든 방법",
+   "value": "공개 보도와 공시를 조사해 정리한 보고서(Anduril 기업 심층 분석)에서 옮긴 값. 행마다 출처 이름(source)과 주소(url)가 있다."
+  }
+ ]
+}

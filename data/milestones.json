@@ -1,0 +1,74 @@
+{
+ "rows": [
+  {
+   "year": 2017,
+   "event": "4월 설립, Founders Fund 시드 투자, 사막에서 첫 Sentry 감시탑 제작",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Anduril_Industries"
+  },
+  {
+   "year": 2018,
+   "event": "텍사스와 샌디에이고에서 감시탑 시험, 세관국경보호국(CBP)이 4기로 도입 시작",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Anduril_Industries"
+  },
+  {
+   "year": 2019,
+   "event": "영국 해군이 Lattice 구매(첫 해외 고객), 9월 기업가치 10억 달러 돌파",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Anduril_Industries"
+  },
+  {
+   "year": 2020,
+   "event": "CBP 감시탑이 정식 사업(program of record)으로 승격, Series C",
+   "source": "FedScoop",
+   "url": "https://www.fedscoop.com/anduril-sentry-towers-cbp/"
+  },
+  {
+   "year": 2021,
+   "event": "첫 인수(Area-I), Series D로 46억 달러 평가",
+   "source": "FedScoop",
+   "url": "https://fedscoop.com/anduril-buys-small-drone-company-expanding-innovative-tech-portfolio/"
+  },
+  {
+   "year": 2022,
+   "event": "특수작전사령부(SOCOM) 10년 대드론 통합 계약, 호주 Ghost Shark 공동개발, Series E",
+   "source": "Built In LA",
+   "url": "https://www.builtinla.com/articles/anduril-raises-1b-8b-valuation"
+  },
+  {
+   "year": 2023,
+   "event": "로켓모터(Adranos)와 Fury(Blue Force Technologies) 인수, Roadrunner 공개",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2023/09/06/anduril-acquires-blue-force-technologies-the-company-behind-the-fury-unmanned-fighter-jet"
+  },
+  {
+   "year": 2024,
+   "event": "공군 무인 전투기(CCA) 사업에서 Boeing, Lockheed Martin, Northrop Grumman을 제치고 선정, 중국 제재, Series F",
+   "source": "Fortune",
+   "url": "https://fortune.com/2024/09/06/defense-tech-startup-anduril-hiring-manufacturing-capacity-us-air-force-fighter-jets/"
+  },
+  {
+   "year": 2025,
+   "event": "Arsenal-1 공장 발표, 육군 IVAS 헤드셋 사업 인수, Series G, 10월 31일 Fury 초도비행",
+   "source": "Air & Space Forces Magazine",
+   "url": "https://www.airandspaceforces.com/anduril-cca-first-flight"
+  },
+  {
+   "year": 2026,
+   "event": "육군 200억 달러 한도 계약, Series H, CCA 양산 계약, Arsenal-2 발표, 직원 약 1만 2,000명",
+   "source": "DefenseScoop",
+   "url": "https://defensescoop.com/2026/06/17/air-force-picks-anduril-general-atomics-to-build-first-operational-cca-drones/"
+  }
+ ],
+ "meta": [
+  {
+   "label": "기준일",
+   "value": "2026-12-25"
+  },
+  {
+   "label": "만든 방법",
+   "value": "공개 보도와 공시를 조사해 정리한 보고서(Anduril 기업 심층 분석)에서 옮긴 값. 행마다 출처 이름(source)과 주소(url)가 있다."
+  }
+ ]
+}

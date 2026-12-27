@@ -1,0 +1,77 @@
+{
+ "rows": [
+  {
+   "year": 2020,
+   "label": "2020",
+   "usd_100m": 1.0,
+   "status": "외부 보도와 추정",
+   "basis": "Forbes 추정(근거 약함)",
+   "source": "Wikipedia(Forbes 추정 인용)",
+   "url": "https://en.wikipedia.org/wiki/Anduril_Industries"
+  },
+  {
+   "year": 2021,
+   "label": "2021",
+   "usd_100m": 1.5,
+   "status": "외부 보도와 추정",
+   "basis": "Sacra 추정(약 1억 달러로 보는 추정도 있음)",
+   "source": "Sacra",
+   "url": "https://sacra.com/research/anduril-the-nintendo-of-american-dynamism/"
+  },
+  {
+   "year": 2022,
+   "label": "2022",
+   "usd_100m": 2.36,
+   "status": "외부 보도와 추정",
+   "basis": "Sacra 추정",
+   "source": "Sacra",
+   "url": "https://sacra.com/research/anduril-the-nintendo-of-american-dynamism/"
+  },
+  {
+   "year": 2023,
+   "label": "2023",
+   "usd_100m": 5.0,
+   "status": "외부 보도와 추정",
+   "basis": "투자자 자료를 인용한 보도(Sacra 추정은 4.2억 달러)",
+   "source": "TechCrunch(The Information 인용)",
+   "url": "https://techcrunch.com/2024/08/07/anduril-raises-1-5b-to-hyper-scale-defense-production"
+  },
+  {
+   "year": 2024,
+   "label": "2024",
+   "usd_100m": 10,
+   "status": "회사 확인",
+   "basis": "회사 확인(약 10억 달러)",
+   "source": "Fortune",
+   "url": "https://fortune.com/2025/06/05/anduril-palmer-luckey-funding-30-billion-valuation-founders-fund/"
+  },
+  {
+   "year": 2025,
+   "label": "2025",
+   "usd_100m": 22,
+   "status": "회사 확인",
+   "basis": "CEO 공개, 미감사",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/05/13/anduril-raises-5b-doubles-valuation-to-61b/"
+  },
+  {
+   "year": 2026,
+   "label": "2026(전망)",
+   "usd_100m": 43,
+   "status": "전망",
+   "basis": "투자자 자료를 인용한 3월 보도. 12월 CEO 언급은 약 45억 달러",
+   "source": "The Information",
+   "url": "https://www.theinformation.com/articles/anduril-forecasts-4-billion-sales-1-billion-losses"
+  }
+ ],
+ "meta": [
+  {
+   "label": "기준일",
+   "value": "2026-12-25"
+  },
+  {
+   "label": "만든 방법",
+   "value": "공개 보도와 공시를 조사해 정리한 보고서(Anduril 기업 심층 분석)에서 옮긴 값. 행마다 출처 이름(source)과 주소(url)가 있다."
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "rows": [
+  {
+   "agency": "세관국경보호국(CBP)",
+   "dept": "국토안보부",
+   "obligations": 4.312,
+   "source": "Compound.ie(USAspending 집계)",
+   "url": "https://compound.ie/wealth/anduril-valuation-105-billion-revenue-federal-contracts/"
+  },
+  {
+   "agency": "특수작전사령부(SOCOM)",
+   "dept": "국방부",
+   "obligations": 3.306,
+   "source": "Compound.ie(USAspending 집계)",
+   "url": "https://compound.ie/wealth/anduril-valuation-105-billion-revenue-federal-contracts/"
+  },
+  {
+   "agency": "육군",
+   "dept": "국방부",
+   "obligations": 2.712,
+   "source": "Compound.ie(USAspending 집계)",
+   "url": "https://compound.ie/wealth/anduril-valuation-105-billion-revenue-federal-contracts/"
+  },
+  {
+   "agency": "해군과 해병대",
+   "dept": "국방부",
+   "obligations": 2.148,
+   "source": "Compound.ie(USAspending 집계)",
+   "url": "https://compound.ie/wealth/anduril-valuation-105-billion-revenue-federal-contracts/"
+  },
+  {
+   "agency": "공군과 우주군",
+   "dept": "국방부",
+   "obligations": 0.69,
+   "source": "Compound.ie(USAspending 집계)",
+   "url": "https://compound.ie/wealth/anduril-valuation-105-billion-revenue-federal-contracts/"
+  },
+  {
+   "agency": "에너지부(핵안보청)",
+   "dept": "에너지부",
+   "obligations": 0.4,
+   "source": "Compound.ie(USAspending 집계)",
+   "url": "https://compound.ie/wealth/anduril-valuation-105-billion-revenue-federal-contracts/"
+  }
+ ],
+ "meta": [
+  {
+   "label": "기준일",
+   "value": "2026-12-25"
+  },
+  {
+   "label": "만든 방법",
+   "value": "공개 보도와 공시를 조사해 정리한 보고서(Anduril 기업 심층 분석)에서 옮긴 값. 행마다 출처 이름(source)과 주소(url)가 있다."
+  }
+ ]
+}

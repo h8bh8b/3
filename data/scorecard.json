@@ -1,0 +1,98 @@
+{
+ "rows": [
+  {
+   "program": "육군 전사 계약(한도 200억 달러)",
+   "result": "수주",
+   "detail": "단독 수주, 실제 발주는 한도의 1%대",
+   "source": "U.S. Army",
+   "url": "https://www.army.mil/article/291074/u_s_army_awards_enterprise_contract_for_it_commercial_solutions"
+  },
+  {
+   "program": "영국 Project NYX(아파치 무인 동반기)",
+   "result": "수주",
+   "detail": "BAE Systems, Tekever, Thales를 제침",
+   "source": "The Aviationist",
+   "url": "https://theaviationist.com/2026/12/10/anduril-uk-project-nyx/"
+  },
+  {
+   "program": "공군 CCA Increment 1 양산",
+   "result": "공동 수주",
+   "detail": "General Atomics와 나눠 갖고 물량은 생산분마다 경쟁",
+   "source": "DefenseScoop",
+   "url": "https://defensescoop.com/2026/06/17/air-force-picks-anduril-general-atomics-to-build-first-operational-cca-drones/"
+  },
+  {
+   "program": "골든돔 우주 기반 요격체 시제",
+   "result": "공동 수주",
+   "detail": "12개사가 합계 최대 32억 달러를 나눔",
+   "source": "Air & Space Forces Magazine",
+   "url": "https://www.airandspaceforces.com/space-force-reveals-space-based-interceptor-awards-golden-dome/"
+  },
+  {
+   "program": "공군 MQ-9 후속기(MMA)",
+   "result": "공동 수주",
+   "detail": "7개 업체, 시제 자금 1.5억 달러",
+   "source": "Breaking Defense",
+   "url": "https://breakingdefense.com/2026/12/air-force-diu-pick-seven-contenders-to-replace-reaper-in-mma-program/"
+  },
+  {
+   "program": "해군 함재형 CCA 개념 설계",
+   "result": "공동 수주",
+   "detail": "Boeing, General Atomics, Northrop Grumman과 함께",
+   "source": "FlightGlobal",
+   "url": "https://www.flightglobal.com/military-uavs/us-navy-awards-contracts-for-carrier-based-uncrewed-fighter-jets/164412.article"
+  },
+  {
+   "program": "CCA 임무 자율 소프트웨어",
+   "result": "진행 중",
+   "detail": "2025년 탈락 뒤 2026년 6월 3개사에 재선정, 2027년 여름 결정",
+   "source": "TWZ",
+   "url": "https://twz.com/air/usaf-orders-both-general-atomics-fq-42-and-andurils-fq-44-into-production"
+  },
+  {
+   "program": "육군 IFPC 2차 요격체",
+   "result": "진행 중",
+   "detail": "Boeing과 Anduril 팀이 Lockheed Martin과 경쟁, 2027년 4분기",
+   "source": "Breaking Defense",
+   "url": "https://breakingdefense.com/2026/09/army-selects-lockheed-boeing-anduril-team-for-next-phase-in-ifpc-inc-2-competition/"
+  },
+  {
+   "program": "해군 무인수상정(MASC, MUSV)",
+   "result": "탈락",
+   "detail": "사업이 취소됐고 후속 명단에서도 빠져 시애틀 조선소에서 철수",
+   "source": "GeekWire",
+   "url": "https://www.geekwire.com/2026/anduril-exits-seattle-shipyard-following-canceled-navy-program-and-omission-from-new-warship-list/"
+  },
+  {
+   "program": "호주 국산 로켓모터",
+   "result": "탈락",
+   "detail": "우선 협력사는 Northrop Grumman 호주",
+   "source": "호주 국방부",
+   "url": "https://www.minister.defence.gov.au/media-releases/2026-04-30/australia-takes-leap-forward-self-reliance-launch-rocket-motor-manufacturing"
+  },
+  {
+   "program": "호주 육군 대드론 개발",
+   "result": "탈락",
+   "detail": "AIM Defence와 Sypaq가 수주",
+   "source": "Defense News",
+   "url": "https://www.defensenews.com/?p=72483"
+  },
+  {
+   "program": "넘겨받은 육군 IVAS 헤드셋",
+   "result": "무산",
+   "detail": "약 1만 대가 배치되지 않고 보관",
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/07/10/us-army-ivas-goggles-gao/"
+  }
+ ],
+ "meta": [
+  {
+   "label": "기준일",
+   "value": "2026-12-25"
+  },
+  {
+   "label": "만든 방법",
+   "value": "공개 보도와 공시를 조사해 정리한 보고서(Anduril 기업 심층 분석)에서 옮긴 값. 행마다 출처 이름(source)과 주소(url)가 있다."
+  }
+ ]
+}

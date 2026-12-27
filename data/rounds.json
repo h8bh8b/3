@@ -1,0 +1,131 @@
+{
+ "rows": [
+  {
+   "round": "Seed",
+   "short": "Seed",
+   "date": "2017-07-01",
+   "when": "2017년 7월",
+   "amount": 0.175,
+   "post": 0.88,
+   "price": 0.55,
+   "lead": "Founders Fund",
+   "status": "기업가치는 추정",
+   "source": "Forge",
+   "url": "https://forgeglobal.com/anduril_stock"
+  },
+  {
+   "round": "Series A",
+   "short": "A",
+   "date": "2018-05-01",
+   "when": "2018년 5월",
+   "amount": 0.41,
+   "post": 2.62,
+   "price": 1.17,
+   "lead": "Founders Fund",
+   "status": "기업가치는 추정",
+   "source": "Forge",
+   "url": "https://forgeglobal.com/anduril_stock"
+  },
+  {
+   "round": "Series B",
+   "short": "B",
+   "date": "2019-09-01",
+   "when": "2019년 9월",
+   "amount": 1.2,
+   "post": 10,
+   "price": 3.61,
+   "lead": "불명확(a16z 참여)",
+   "status": "약 10억 달러 남짓",
+   "source": "Forge",
+   "url": "https://forgeglobal.com/anduril_stock"
+  },
+  {
+   "round": "Series C",
+   "short": "C",
+   "date": "2020-07-01",
+   "when": "2020년 7월",
+   "amount": 2.0,
+   "post": 19,
+   "price": 5.93,
+   "lead": "Andreessen Horowitz(a16z)",
+   "status": "발표",
+   "source": "America Defense Tech",
+   "url": "https://www.americadefensetech.com/news/anduril-valuation-funding-history"
+  },
+  {
+   "round": "Series D",
+   "short": "D",
+   "date": "2021-06-01",
+   "when": "2021년 6월",
+   "amount": 4.5,
+   "post": 46,
+   "price": 12.29,
+   "lead": "Elad Gil",
+   "status": "발표",
+   "source": "Value Add VC",
+   "url": "https://valueaddvc.com/blog/is-anduril-profitable-2026-4-3b-revenue-1-2b-operating-loss"
+  },
+  {
+   "round": "Series E",
+   "short": "E",
+   "date": "2022-12-01",
+   "when": "2022년 12월",
+   "amount": 14.8,
+   "post": 84.8,
+   "price": 16.52,
+   "lead": "Valor Equity Partners",
+   "status": "발표",
+   "source": "Defense News",
+   "url": "https://www.defensenews.com/industry/2022/12/02/defense-startup-anduril-secures-15-billion-investment/"
+  },
+  {
+   "round": "Series F",
+   "short": "F",
+   "date": "2024-08-01",
+   "when": "2024년 8월",
+   "amount": 15,
+   "post": 140,
+   "price": 21.74,
+   "lead": "Founders Fund, Sands Capital",
+   "status": "발표",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2024/08/07/anduril-raises-1-5b-to-hyper-scale-defense-production"
+  },
+  {
+   "round": "Series G",
+   "short": "G",
+   "date": "2025-06-01",
+   "when": "2025년 6월",
+   "amount": 25,
+   "post": 305,
+   "price": 40.88,
+   "lead": "Founders Fund(10억 달러)",
+   "status": "발표",
+   "source": "Fortune",
+   "url": "https://fortune.com/2025/06/05/anduril-palmer-luckey-funding-30-billion-valuation-founders-fund/"
+  },
+  {
+   "round": "Series H",
+   "short": "H",
+   "date": "2026-05-13",
+   "when": "2026년 5월 13일",
+   "amount": 50,
+   "post": 610,
+   "price": 68.95,
+   "lead": "Thrive Capital, a16z",
+   "status": "발표",
+   "source": "Reuters(Yahoo Finance 전재)",
+   "url": "https://finance.yahoo.com/news/us-defense-firm-anduril-raises-073253279.html"
+  }
+ ],
+ "meta": [
+  {
+   "label": "기준일",
+   "value": "2026-12-25"
+  },
+  {
+   "label": "만든 방법",
+   "value": "공개 보도와 공시를 조사해 정리한 보고서(Anduril 기업 심층 분석)에서 옮긴 값. 행마다 출처 이름(source)과 주소(url)가 있다."
+  }
+ ]
+}

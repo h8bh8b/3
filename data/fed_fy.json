@@ -1,0 +1,74 @@
+{
+ "rows": [
+  {
+   "fy": "FY2019",
+   "short": "FY19",
+   "obligations": 0.068,
+   "source": "Compound.ie(USAspending 집계)",
+   "url": "https://compound.ie/wealth/anduril-valuation-105-billion-revenue-federal-contracts/"
+  },
+  {
+   "fy": "FY2020",
+   "short": "FY20",
+   "obligations": 0.903,
+   "source": "Compound.ie(USAspending 집계)",
+   "url": "https://compound.ie/wealth/anduril-valuation-105-billion-revenue-federal-contracts/"
+  },
+  {
+   "fy": "FY2021",
+   "short": "FY21",
+   "obligations": 0.535,
+   "source": "Compound.ie(USAspending 집계)",
+   "url": "https://compound.ie/wealth/anduril-valuation-105-billion-revenue-federal-contracts/"
+  },
+  {
+   "fy": "FY2022",
+   "short": "FY22",
+   "obligations": 2.107,
+   "source": "Compound.ie(USAspending 집계)",
+   "url": "https://compound.ie/wealth/anduril-valuation-105-billion-revenue-federal-contracts/"
+  },
+  {
+   "fy": "FY2023",
+   "short": "FY23",
+   "obligations": 2.358,
+   "source": "Compound.ie(USAspending 집계)",
+   "url": "https://compound.ie/wealth/anduril-valuation-105-billion-revenue-federal-contracts/"
+  },
+  {
+   "fy": "FY2024",
+   "short": "FY24",
+   "obligations": 6.571,
+   "source": "Compound.ie(USAspending 집계)",
+   "url": "https://compound.ie/wealth/anduril-valuation-105-billion-revenue-federal-contracts/"
+  },
+  {
+   "fy": "FY2025",
+   "short": "FY25",
+   "obligations": 6.115,
+   "source": "Compound.ie(USAspending 집계)",
+   "url": "https://compound.ie/wealth/anduril-valuation-105-billion-revenue-federal-contracts/"
+  },
+  {
+   "fy": "FY2026",
+   "short": "FY26",
+   "obligations": 13.6,
+   "source": "Compound.ie(USAspending 집계)",
+   "url": "https://compound.ie/wealth/anduril-valuation-105-billion-revenue-federal-contracts/"
+  }
+ ],
+ "meta": [
+  {
+   "label": "기준일",
+   "value": "2026-12-25"
+  },
+  {
+   "label": "만든 방법",
+   "value": "공개 보도와 공시를 조사해 정리한 보고서(Anduril 기업 심층 분석)에서 옮긴 값. 행마다 출처 이름(source)과 주소(url)가 있다."
+  },
+  {
+   "label": "주의",
+   "value": "FY2026은 조회일에 따라 13.2억~13.6억 달러로 다르게 잡힘. FY2025는 다른 추적 업체 집계로 약 4.4억 달러이고 차이는 설명되지 않았음."
+  }
+ ]
+}

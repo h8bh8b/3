@@ -1,0 +1,122 @@
+{
+ "rows": [
+  {
+   "key": "gm_2025",
+   "metric": "매출총이익률 2025",
+   "value": 38,
+   "unit": "%",
+   "basis": "투자자 자료 보도",
+   "source": "Contrary Research",
+   "url": "https://research.contrary.com/company/anduril"
+  },
+  {
+   "key": "gm_2026",
+   "metric": "매출총이익률 2026(전망)",
+   "value": 36,
+   "unit": "%",
+   "basis": "투자자 자료 보도",
+   "source": "Contrary Research",
+   "url": "https://research.contrary.com/company/anduril"
+  },
+  {
+   "key": "gm_2030",
+   "metric": "매출총이익률 2030(계획)",
+   "value": 40,
+   "unit": "%",
+   "basis": "투자자 자료 보도",
+   "source": "Contrary Research",
+   "url": "https://research.contrary.com/company/anduril"
+  },
+  {
+   "key": "om_2025",
+   "metric": "영업이익률 2025",
+   "value": -36,
+   "unit": "%",
+   "basis": "역산",
+   "source": "Business Case Weekly",
+   "url": "https://businesscaseweekly.substack.com/p/bcw-58-anduril"
+  },
+  {
+   "key": "om_2026",
+   "metric": "영업이익률 2026(전망)",
+   "value": -28,
+   "unit": "%",
+   "basis": "역산",
+   "source": "Business Case Weekly",
+   "url": "https://businesscaseweekly.substack.com/p/bcw-58-anduril"
+  },
+  {
+   "key": "rnd_anduril",
+   "metric": "매출 대비 연구개발비(Anduril, 2025)",
+   "value": 60,
+   "unit": "% 초과",
+   "basis": "보도",
+   "source": "Contrary Research",
+   "url": "https://research.contrary.com/company/anduril"
+  },
+  {
+   "key": "rnd_primes_high",
+   "metric": "매출 대비 자체 연구개발비(미국 5대 프라임, 상단)",
+   "value": 3.2,
+   "unit": "%",
+   "basis": "10-K 기준 0.9~3.2%",
+   "source": "Business Case Weekly",
+   "url": "https://businesscaseweekly.substack.com/p/bcw-58-anduril"
+  },
+  {
+   "key": "gm_l3harris",
+   "metric": "L3Harris 매출총이익률 2025",
+   "value": 25.7,
+   "unit": "%",
+   "basis": "비교 대상",
+   "source": "Business Case Weekly",
+   "url": "https://businesscaseweekly.substack.com/p/bcw-58-anduril"
+  },
+  {
+   "key": "cash_2025",
+   "metric": "2025년 말 보유 현금",
+   "value": 20,
+   "unit": "억 달러",
+   "basis": "보도(약 20억 달러)",
+   "source": "Contrary Research",
+   "url": "https://research.contrary.com/company/anduril"
+  },
+  {
+   "key": "burn_2025",
+   "metric": "2025년 현금 소진(하단)",
+   "value": 8,
+   "unit": "억 달러",
+   "basis": "연 8억~9억 달러 예상 보도",
+   "source": "The Information",
+   "url": "https://www.theinformation.com/articles/anduril-hot-ticket-despite-burning-800-million-cash"
+  },
+  {
+   "key": "burn_2025_high",
+   "metric": "2025년 현금 소진(상단)",
+   "value": 9,
+   "unit": "억 달러",
+   "basis": "연 8억~9억 달러 예상 보도",
+   "source": "The Information",
+   "url": "https://www.theinformation.com/articles/anduril-hot-ticket-despite-burning-800-million-cash"
+  },
+  {
+   "key": "breakeven",
+   "metric": "흑자 전환 예상 연도",
+   "value": 2030,
+   "unit": "년",
+   "basis": "그 전에는 흑자를 기대하지 않는다는 보도",
+   "source": "Built In",
+   "url": "https://builtin.com/articles/what-is-anduril"
+  }
+ ],
+ "meta": [
+  {
+   "label": "기준일",
+   "value": "2026-12-25"
+  },
+  {
+   "label": "만든 방법",
+   "value": "공개 보도와 공시를 조사해 정리한 보고서(Anduril 기업 심층 분석)에서 옮긴 값. 행마다 출처 이름(source)과 주소(url)가 있다."
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "rows": [
+  {
+   "company": "Lockheed Martin",
+   "revenue": 721,
+   "who": "비교",
+   "source": "Defense News",
+   "url": "https://defensenews.com/industry/2026/09/03/defense-firms-soar-on-ample-military-spending-testing-manufacturing-schemes"
+  },
+  {
+   "company": "RTX",
+   "revenue": 460,
+   "who": "비교",
+   "source": "Defense News",
+   "url": "https://defensenews.com/industry/2026/09/03/defense-firms-soar-on-ample-military-spending-testing-manufacturing-schemes"
+  },
+  {
+   "company": "General Dynamics",
+   "revenue": 394,
+   "who": "비교",
+   "source": "Defense News",
+   "url": "https://defensenews.com/industry/2026/09/03/defense-firms-soar-on-ample-military-spending-testing-manufacturing-schemes"
+  },
+  {
+   "company": "Northrop Grumman",
+   "revenue": 370,
+   "who": "비교",
+   "source": "Defense News",
+   "url": "https://defensenews.com/industry/2026/09/03/defense-firms-soar-on-ample-military-spending-testing-manufacturing-schemes"
+  },
+  {
+   "company": "BAE Systems",
+   "revenue": 360,
+   "who": "비교",
+   "source": "Defense News",
+   "url": "https://defensenews.com/industry/2026/09/03/defense-firms-soar-on-ample-military-spending-testing-manufacturing-schemes"
+  },
+  {
+   "company": "Boeing(방산 부문)",
+   "revenue": 357,
+   "who": "비교",
+   "source": "Defense News",
+   "url": "https://defensenews.com/industry/2026/09/03/defense-firms-soar-on-ample-military-spending-testing-manufacturing-schemes"
+  },
+  {
+   "company": "L3Harris",
+   "revenue": 174,
+   "who": "비교",
+   "source": "Defense News",
+   "url": "https://defensenews.com/industry/2026/09/03/defense-firms-soar-on-ample-military-spending-testing-manufacturing-schemes"
+  },
+  {
+   "company": "Anduril",
+   "revenue": 22,
+   "who": "Anduril",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/05/13/anduril-raises-5b-doubles-valuation-to-61b/"
+  }
+ ],
+ "meta": [
+  {
+   "label": "기준일",
+   "value": "2026-12-25"
+  },
+  {
+   "label": "만든 방법",
+   "value": "공개 보도와 공시를 조사해 정리한 보고서(Anduril 기업 심층 분석)에서 옮긴 값. 행마다 출처 이름(source)과 주소(url)가 있다."
+  }
+ ]
+}
